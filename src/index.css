@@ -1,3 +1,5 @@
+@import "./styles/doodles.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,77 +7,33 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    background-color: #FFF8F0;
+    color: #30243D;
+  }
+
+  body {
+    background-color: #FFF8F0;
+    color: #30243D;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
   }
 }
 
-@layer utilities {
-  .transition-standard {
-    @apply transition-all duration-500 ease-in-out;
-  }
+/* Custom interactive button style */
+.btn-playful {
+  @apply inline-flex items-center justify-center font-bold px-6 py-3 rounded-full border-2 border-plum bg-white text-plum shadow-playful hover:shadow-playful-hover hover:translate-x-[2px] hover:translate-y-[2px] active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all duration-150 cursor-pointer;
 }
 
-@keyframes shimmer {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
+.btn-playful-primary {
+  @apply inline-flex items-center justify-center font-bold px-6 py-3 rounded-full border-2 border-plum bg-pink text-plum shadow-playful hover:bg-pink-dark hover:shadow-playful-hover hover:translate-x-[2px] hover:translate-y-[2px] active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all duration-150 cursor-pointer;
 }
 
-@keyframes fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
+.btn-playful-secondary {
+  @apply inline-flex items-center justify-center font-bold px-6 py-3 rounded-full border-2 border-plum bg-lavender text-plum shadow-playful hover:bg-lavender-dark hover:shadow-playful-hover hover:translate-x-[2px] hover:translate-y-[2px] active:translate-x-[4px] active:translate-y-[4px] active:shadow-none transition-all duration-150 cursor-pointer;
 }
 
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
-@keyframes blob {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(30px, -50px) scale(1.1); }
-  66% { transform: translate(-20px, 20px) scale(0.9); }
-}
-
-.animate-shimmer {
-  animation: shimmer 2s infinite;
-}
-
-.animate-fade-in {
-  animation: fade-in 0.5s ease-out;
-}
-
-.animate-blink {
-  animation: blink 1s step-end infinite;
-}
-
-.animate-blob {
-  animation: blob 7s infinite;
-}
-
-.animation-delay-2000 {
-  animation-delay: 2s;
-}
-.animation-delay-4000 {
-  animation-delay: 4s;
-}
-
-/* Scroll Reveal Animations */
-.reveal-hidden {
-  opacity: 0;
-  transform: translateY(2rem) scale(0.98);
-  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: transform, opacity;
-}
-
-.reveal-visible {
-  opacity: 1;
-  transform: translateY(0) scale(1);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .reveal-hidden {
-    transition: none;
-    transform: none;
-    opacity: 1;
-    will-change: auto;
-  }
+.card-playful {
+  @apply bg-white border-2 border-plum rounded-2xl p-6 shadow-playful hover:shadow-playful-lg hover:-translate-y-1 transition-all duration-200;
 }
