@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Mail, FileText, Check, Copy, Send } from 'lucide-react';
-import { GithubIcon, LinkedinIcon } from '../components/DoodleIcons';
+import { GithubIcon, LinkedinIcon, LeetCodeIcon } from '../components/DoodleIcons';
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -68,26 +68,26 @@ export default function Contact() {
             </button>
           </div>
 
-          {/* Direct Action Links Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 max-w-lg mx-auto">
+          {/* Direct Action Links Grid (Email, GitHub, LinkedIn, LeetCode) */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-xl mx-auto">
             
             {/* Send Mail */}
             <a
               href={`mailto:${emailAddress}`}
-              className="btn-playful-primary py-3 px-4 text-xs sm:text-sm flex items-center justify-center gap-2"
+              className="btn-playful-primary py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
             >
-              <Send className="w-4 h-4" />
-              <span>Send Email</span>
+              <Send className="w-3.5 h-3.5" />
+              <span>Email</span>
             </a>
 
             {/* GitHub */}
             <a
-              href="https://github.com/Anushka326"
+              href="https://github.com/anushka326"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-playful py-3 px-4 text-xs sm:text-sm flex items-center justify-center gap-2"
+              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
             >
-              <GithubIcon className="w-4 h-4" color="#30243D" />
+              <GithubIcon className="w-3.5 h-3.5" color="#30243D" />
               <span>GitHub</span>
             </a>
 
@@ -96,10 +96,21 @@ export default function Contact() {
               href="https://www.linkedin.com/in/anushka-p-978a8b327/"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-playful py-3 px-4 text-xs sm:text-sm flex items-center justify-center gap-2"
+              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
             >
-              <LinkedinIcon className="w-4 h-4" color="#30243D" />
+              <LinkedinIcon className="w-3.5 h-3.5" color="#30243D" />
               <span>LinkedIn</span>
+            </a>
+
+            {/* LeetCode */}
+            <a
+              href="https://leetcode.com/u/anushka-326/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
+            >
+              <LeetCodeIcon className="w-3.5 h-3.5" color="#30243D" />
+              <span>LeetCode</span>
             </a>
 
           </div>

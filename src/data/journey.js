@@ -1,79 +1,96 @@
 /**
  * Journey Data Model - "My Developer Timeline"
- * Vertical illustrated timeline mapping Anushka's genuine learning & engineering journey.
+ * Accurately maps Anushka Pise's verified academic progression,
+ * internships, research publications, and major project quests.
  */
 
 export const journeyMilestones = [
   {
     step: "01",
-    year: "Academic Inception",
-    title: "AI & Data Science Degree Journey",
-    subtitle: "Laying the Mathematical & Algorithmic Foundation",
-    category: "Academics & Core Coding",
-    description: "Began undergraduate studies in Artificial Intelligence & Data Science. Mastered object-oriented programming in C++ and Java, probability, linear algebra, and data structures while adopting Python as the daily language of choice.",
-    tags: ["AI & Data Science", "Python", "C++", "Algorithms"],
+    year: "2022 – 2025",
+    title: "Diploma in Computer Engineering",
+    subtitle: "Vidya Pratishthan Polytechnic, Indapur • 92.29%",
+    category: "Academic Foundation",
+    description: "Built rigorous core computer science and engineering fundamentals in C, C++, Java, data structures, database management systems, and web architecture, graduating with 92.29%.",
+    tags: ["Computer Engineering", "C++", "Java", "DSA", "DBMS"],
     themeColor: "yellow",
-    accentHex: "#FFE49B",
-    icon: "book-open"
+    accentHex: "#FFE49B"
   },
   {
     step: "02",
-    year: "Full-Stack Expansion",
-    title: "Web & Mobile Applications",
-    subtitle: "Turning Logic into Interactive Software",
-    category: "Software Development",
-    description: "Discovered the craft of building responsive user interfaces. Built an Android Language Learning App and transitioned into modern frontend frameworks including React, Tailwind CSS, and REST API integration.",
-    tags: ["React", "JavaScript", "Android Dev", "Tailwind CSS"],
+    year: "June 2024 – July 2024",
+    title: "Data Analytics Internship",
+    subtitle: "Excellent Software Services",
+    category: "Industry Experience",
+    description: "Preprocessed and conducted Exploratory Data Analysis (EDA) on over 4,500 sales records using Python, Pandas, and NumPy. Engineered an interactive Power BI KPI dashboard to deliver business intelligence.",
+    tags: ["Data Analytics", "Python", "Pandas", "Power BI", "EDA"],
     themeColor: "mint",
-    accentHex: "#BCE8D5",
-    icon: "code"
+    accentHex: "#BCE8D5"
   },
   {
     step: "03",
-    year: "Computer Vision & Assistive AI",
-    title: "Image Captioning System",
-    subtitle: "AI for Real-World Social Impact",
-    category: "Deep Learning & Vision",
-    description: "Engineered an end-to-end computer vision and natural language processing system that detects scene elements and generates descriptive audio speech for visually impaired users.",
-    tags: ["Computer Vision", "CNN", "NLP", "Accessibility", "TTS"],
+    year: "2025 – 2028",
+    title: "B.Tech in Artificial Intelligence & Data Science",
+    subtitle: "BRACT's Vishwakarma Institute of Technology, Pune • CGPA: 9.12",
+    category: "Advanced Degree",
+    description: "Pursuing specialized undergraduate degree in AI & Data Science at VIT Pune, focusing on machine learning, deep neural architectures, mathematical optimization, and advanced software systems.",
+    tags: ["VIT Pune", "AI & Data Science", "CGPA 9.12", "Machine Learning"],
     themeColor: "lavender",
-    accentHex: "#DCCBFF",
-    icon: "sparkles"
+    accentHex: "#DCCBFF"
   },
   {
     step: "04",
-    year: "Agentic Systems & Industry Skills",
-    title: "SymptoGuard AI & Certifications",
-    subtitle: "Healthcare AI & Enterprise Analytics",
-    category: "AI Engineering",
-    description: "Engineered SymptoGuard AI for early healthcare triage guidance. Completed ProgressionSchool's Certified Agentic AI Workshop and Deloitte's Data Analytics simulation on Forage.",
-    tags: ["Agentic AI", "Healthcare Tech", "FastAPI", "Data Analytics"],
+    year: "2025",
+    title: "Assistive AI & Systems Engineering",
+    subtitle: "Image Captioning System & AeroSlot Scheduler",
+    category: "Project Breakthroughs",
+    description: "Built an assistive Image Captioning System for visually impaired users using CNNs and NLP with text-to-speech audio feedback. Architected the high-performance AeroSlot Scheduler using C++ constraint algorithms and Python AI.",
+    tags: ["Computer Vision", "CNN", "NLP", "C++", "Constraint Solver"],
     themeColor: "pink",
-    accentHex: "#F7B8CC",
-    icon: "shield"
+    accentHex: "#F7B8CC"
   },
   {
     step: "05",
-    year: "Hackathons & Financial Tools",
-    title: "SnapBudget OCR & NovaExpense",
-    subtitle: "High-Paced Collaborative Problem Solving",
-    category: "Hackathons & FinTech",
-    description: "Teamed up in HackArena to build SnapBudget OCR, extracting receipt data with high fidelity. Followed up by developing NovaExpense, focusing on sleek TypeScript state management and personal finance analytics.",
-    tags: ["HackArena", "Tesseract OCR", "TypeScript", "React"],
-    themeColor: "mint",
-    accentHex: "#BCE8D5",
-    icon: "trophy"
+    year: "July 2026 – Present",
+    title: "AI Intern",
+    subtitle: "Codec Technologies",
+    category: "Professional Experience",
+    description: "Developing production AI-powered applications leveraging Python, Generative AI, and Large Language Models. Building and integrating robust FastAPI REST endpoints and AI pipelines within an agile engineering environment.",
+    tags: ["Codec Technologies", "Generative AI", "LLMs", "FastAPI", "Python"],
+    themeColor: "yellow",
+    accentHex: "#FFE49B"
   },
   {
     step: "06",
-    year: "High-Performance Systems & DevOps",
-    title: "AeroSlot Scheduler & Cloud CI/CD",
-    subtitle: "Combining Algorithmic Runtimes with Automation",
-    category: "Systems & Cloud",
-    description: "Built the AeroSlot Scheduler airport slot allocation system blending a C++ scheduling core with Python delay-prediction AI. Certified in Azure DevOps CI/CD pipeline automation.",
-    tags: ["C++ Core", "Python AI", "Azure DevOps", "Systems Design"],
-    themeColor: "yellow",
-    accentHex: "#FFE49B",
-    icon: "rocket"
+    year: "2026",
+    title: "RAG & Multimodal AI Platforms",
+    subtitle: "IntelliHire, TEXTA & FoodFresh AI",
+    category: "Generative AI Platforms",
+    description: "Engineered IntelliHire for semantic recruitment matching with FAISS and Gemini AI, TEXTA for citation-grounded RAG document retrieval, and FoodFresh AI combining GroundingDINO, SigLIP-2, and ResNet-18 for food freshness analysis.",
+    tags: ["RAG", "FAISS", "Sentence Transformers", "Gemini 2.5 Flash", "SigLIP-2"],
+    themeColor: "mint",
+    accentHex: "#BCE8D5"
+  },
+  {
+    step: "07",
+    year: "2026",
+    title: "IEEE Publication & Conference Best Presentation",
+    subtitle: "IEEE Explore & ICSMRK Conference",
+    category: "Research & Recognition",
+    description: "Co-authored a Machine Learning research paper published in IEEE Explore. Delivered an oral presentation on TEXTA document retrieval (RAG) at the ICSMRK Conference, earning official Best Presentation recognition.",
+    tags: ["IEEE Publication", "ICSMRK Best Presentation", "RAG Research", "ML Paper"],
+    themeColor: "lavender",
+    accentHex: "#DCCBFF"
+  },
+  {
+    step: "08",
+    year: "2026",
+    title: "Sustainability & Academic AI Agents",
+    subtitle: "CarbonWise AI & Scholarly Study Smart Agent",
+    category: "Full-Stack AI & Agents",
+    description: "Engineered CarbonWise AI for transparent carbon footprint tracking and Gemini-powered eco-coaching (deployed live on Vercel), along with Scholarly, an autonomous study and research intelligence agent for students.",
+    tags: ["CarbonWise AI", "Scholarly Agent", "Gemini API", "Full-Stack AI", "Vercel"],
+    themeColor: "pink",
+    accentHex: "#F7B8CC"
   }
 ];

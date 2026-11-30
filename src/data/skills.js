@@ -1,69 +1,110 @@
 /**
  * Skills Data Model - "My Tech Universe"
- * Organized strictly by verified skills and categorized cleanly.
+ * Strictly sourced from Anushka Pise's verified resume.
+ * No fabricated percentages; focuses on verified skills, frameworks, and tools.
  */
 
 export const skillCategories = [
   {
     id: "programming",
-    title: "Programming",
-    tagline: "Core computational languages & algorithms",
+    title: "Programming Languages",
+    tagline: "Core languages for systems, algorithms & AI",
     accent: "yellow",
     accentHex: "#FFE49B",
-    icon: "code",
     skills: [
-      { name: "Python", level: "Primary Language", note: "AI, ML, Data & Scripting", icon: "python" },
-      { name: "C++", level: "Core Foundations", note: "Data Structures & Performance", icon: "cplusplus" },
-      { name: "Java", level: "Object-Oriented", note: "OOP, System Architecture", icon: "java" },
-      { name: "JavaScript", level: "Modern ES6+", note: "Frontend Logic & Interactivity", icon: "javascript" },
-      { name: "TypeScript", level: "Type-Safe Web", note: "Scalable Application State", icon: "typescript" },
+      { name: "Python", level: "Primary Language", note: "AI, ML, FastAPI, Scripting" },
+      { name: "C++", level: "Core Foundations", note: "Algorithms & High-Performance Solvers" },
+      { name: "C", level: "Low-Level Foundations", note: "Memory Management & Computer Architecture" },
+      { name: "JavaScript", level: "Modern ES6+", note: "Frontend Logic & Interactivity" },
+      { name: "SQL", level: "Relational Queries", note: "Complex Queries, Joins & Schemas" },
     ]
   },
   {
     id: "ai-ml",
-    title: "AI & Machine Learning",
-    tagline: "Intelligent systems & neural architectures",
+    title: "AI / ML / LLMs",
+    tagline: "Machine learning, neural models & generative AI",
     accent: "pink",
     accentHex: "#F7B8CC",
-    icon: "brain",
     skills: [
-      { name: "Machine Learning", level: "Algorithms & Modeling", note: "Supervised & Unsupervised Learning", icon: "brain" },
-      { name: "Deep Learning", level: "Neural Networks", note: "CNNs, Pattern Extraction", icon: "network" },
-      { name: "Natural Language Processing", level: "NLP & Text AI", note: "Text Processing, Sentiment & Triage", icon: "message" },
-      { name: "Computer Vision", level: "Vision AI", note: "Image Processing, Captioning & OCR", icon: "eye" },
-      { name: "TensorFlow", level: "Deep Learning Framework", note: "Model Training & Pipeline", icon: "tensorflow" },
-      { name: "Scikit-learn", level: "ML Toolkit", note: "Regression, Clustering & Evaluation", icon: "scikitlearn" },
-      { name: "OpenCV", level: "Vision Library", note: "Frame Manipulation & Detection", icon: "opencv" },
+      { name: "Generative AI & LLMs", level: "Applied GenAI", note: "Prompt Chaining, Tool Use & LLM Apps" },
+      { name: "RAG & AI Agents", level: "Retrieval Systems", note: "Vector Embeddings & Context Retrieval" },
+      { name: "Semantic Search", level: "Vector Similarity", note: "Chunk Embeddings & Cosine Ranking" },
+      { name: "Sentence Transformers", level: "Embedding Models", note: "Dense Text Representation" },
+      { name: "FAISS", level: "Vector Database", note: "Fast Similarity Search at Scale" },
+      { name: "Machine Learning", level: "Predictive Models", note: "Supervised & Unsupervised Learning" },
+      { name: "NLP", level: "Text Understanding", note: "Tokenization, Parsing & Sentiment" },
+      { name: "Computer Vision", level: "Visual AI", note: "Detection, Captioning & Freshness State" },
+      { name: "PyTorch & TensorFlow", level: "Deep Learning", note: "Neural Training & ResNet Fine-tuning" },
+      { name: "OpenCV", level: "Vision Toolkit", note: "Image Preprocessing & OCR Pipeling" },
     ]
   },
   {
-    id: "web-dev",
-    title: "Web Development",
-    tagline: "Responsive, engaging user interfaces",
+    id: "ai-frameworks",
+    title: "AI Frameworks & APIs",
+    tagline: "High-speed backend orchestration & LLM APIs",
     accent: "mint",
     accentHex: "#BCE8D5",
-    icon: "layout",
     skills: [
-      { name: "React", level: "Frontend Framework", note: "Hooks, Router, Component Systems", icon: "react" },
-      { name: "Tailwind CSS", level: "Utility Styling", note: "Modern Responsive Layouts", icon: "tailwind" },
-      { name: "HTML5 & Modern CSS", level: "Semantic Markup", note: "Accessible Standards & Animation", icon: "html" },
-      { name: "Node.js", level: "Runtime Environment", note: "Backend APIs & Tooling", icon: "nodejs" },
+      { name: "FastAPI", level: "High-Speed Async", note: "RESTful Endpoints & AI Inference APIs" },
+      { name: "Flask", level: "Micro-framework", note: "Lightweight ML Prototyping" },
+      { name: "LangChain", level: "Agentic Chaining", note: "Retrieval & Agent Workflows" },
+      { name: "Gemini API", level: "Multimodal LLMs", note: "Gemini 2.5 Flash Document Reasoning" },
+      { name: "Groq API", level: "Ultra-Fast Inference", note: "Qwen Conversational Streaming" },
+      { name: "Hugging Face Transformers", level: "Model Hub", note: "Pretrained NLP & Vision Pipelines" },
+      { name: "REST APIs", level: "API Engineering", note: "Microservices & Schema Validation" },
+    ]
+  },
+  {
+    id: "backend-frontend",
+    title: "Backend & Frontend",
+    tagline: "Full-stack web applications & responsive dashboards",
+    accent: "lavender",
+    accentHex: "#DCCBFF",
+    skills: [
+      { name: "React.js", level: "UI Library", note: "State Management, Hooks & Responsive UI" },
+      { name: "Node.js", level: "Runtime Engine", note: "Async Server Services & Tooling" },
+      { name: "Express.js", level: "Server Framework", note: "Middleware, Routing & REST APIs" },
+      { name: "Tailwind CSS", level: "Design System", note: "Utility Styling & Custom Pastel Palettes" },
+      { name: "JWT Authentication", level: "Security Protocol", note: "Token-Based User Sessions & Access" },
+    ]
+  },
+  {
+    id: "databases",
+    title: "Databases & Storage",
+    tagline: "Document, relational & embedded databases",
+    accent: "yellow",
+    accentHex: "#FFE49B",
+    skills: [
+      { name: "MongoDB & GridFS", level: "Document Storage", note: "JSON Collections & Binary PDF Chunks" },
+      { name: "SQLite", level: "Embedded Database", note: "Lightweight Local Storage & Testing" },
+      { name: "MySQL", level: "Relational Database", note: "Normalized Schemas & Transactions" },
     ]
   },
   {
     id: "tools",
-    title: "Tools & Technologies",
-    tagline: "Developer workflow, databases & deployment",
-    accent: "lavender",
-    accentHex: "#DCCBFF",
-    icon: "wrench",
+    title: "Developer Tools & Cloud",
+    tagline: "Version control, IDEs & production deployments",
+    accent: "pink",
+    accentHex: "#F7B8CC",
     skills: [
-      { name: "Git & GitHub", level: "Version Control", note: "Collaboration & Repository Management", icon: "git" },
-      { name: "VS Code", level: "Primary IDE", note: "Development Environment & Debugging", icon: "vscode" },
-      { name: "Jupyter Notebook", level: "Data Exploration", note: "Interactive Prototyping & Analysis", icon: "jupyter" },
-      { name: "Power BI", level: "Business Intelligence", note: "Data Visualization & Dashboards", icon: "powerbi" },
-      { name: "MongoDB", level: "NoSQL Database", note: "Document Storage & Querying", icon: "mongodb" },
-      { name: "MySQL", level: "Relational Database", note: "Relational Schemas & SQL Queries", icon: "mysql" },
+      { name: "Git & GitHub", level: "Version Control", note: "Branching, Collaboration & PR Reviews" },
+      { name: "VS Code", level: "Primary IDE", note: "Extensions, Debugging & Shell Workflows" },
+      { name: "Jupyter Notebook", level: "Data Science", note: "EDA, Model Exploration & Testing" },
+      { name: "Render & Vercel", level: "Cloud Hosting", note: "Continuous Deployment for Web & APIs" },
+    ]
+  },
+  {
+    id: "core-cs",
+    title: "Core Computer Science",
+    tagline: "Fundamental engineering principles & systems",
+    accent: "mint",
+    accentHex: "#BCE8D5",
+    skills: [
+      { name: "Data Structures & Algorithms", level: "Core Problem Solving", note: "Trees, Graphs, Dynamic Programming" },
+      { name: "Object-Oriented Programming (OOP)", level: "Design Patterns", note: "Encapsulation, Polymorphism & Modularity" },
+      { name: "DBMS", level: "Database Systems", note: "ACID Properties, Indexing & Normalization" },
+      { name: "Operating Systems", level: "System Architecture", note: "Process Lifecycle, Memory & Threading" },
+      { name: "Computer Networks", level: "Network Protocols", note: "TCP/IP, HTTP/S, Sockets & Architecture" },
     ]
   }
 ];

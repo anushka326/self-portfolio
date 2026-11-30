@@ -1,7 +1,7 @@
 import React from 'react';
 import { achievements } from '../data/achievements';
 import AchievementCard from '../components/AchievementCard';
-import { Trophy, Sparkles, CheckCircle2 } from 'lucide-react';
+import { Trophy, CheckCircle2 } from 'lucide-react';
 
 export default function Achievements() {
   return (
@@ -22,7 +22,7 @@ export default function Achievements() {
       </div>
 
       {/* Grid of Verified Badges */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
         {achievements.map((item) => (
           <AchievementCard key={item.id} achievement={item} />
         ))}

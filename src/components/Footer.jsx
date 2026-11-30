@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Heart } from 'lucide-react';
-import { FlowerDoodle, SparkleDoodle, GithubIcon, LinkedinIcon } from './DoodleIcons';
+import { FlowerDoodle, SparkleDoodle, GithubIcon, LinkedinIcon, LeetCodeIcon } from './DoodleIcons';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -57,10 +57,10 @@ export default function Footer() {
           ))}
         </nav>
 
-        {/* Social Media Links */}
+        {/* Social Media Links (GitHub, LinkedIn, LeetCode, Email) */}
         <div className="flex items-center justify-center gap-3 mb-10">
           <a
-            href="https://github.com/Anushka326"
+            href="https://github.com/anushka326"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
@@ -76,6 +76,15 @@ export default function Footer() {
             className="w-10 h-10 rounded-full border-2 border-plum bg-white hover:bg-pink text-plum flex items-center justify-center shadow-playful-sm hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
           >
             <LinkedinIcon className="w-4 h-4" color="#30243D" />
+          </a>
+          <a
+            href="https://leetcode.com/u/anushka-326/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LeetCode"
+            className="w-10 h-10 rounded-full border-2 border-plum bg-white hover:bg-mint text-plum flex items-center justify-center shadow-playful-sm hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
+          >
+            <LeetCodeIcon className="w-4 h-4" color="#30243D" />
           </a>
           <a
             href="mailto:anushkanpise@gmail.com"

@@ -1,31 +1,42 @@
 import React from 'react';
-import { Sparkles, BookOpen, CheckCircle2 } from 'lucide-react';
+import { Sparkles, BookOpen, CheckCircle2, Briefcase, GraduationCap, Calendar } from 'lucide-react';
 
 export default function About() {
-  const storyPoints = [
+  const educationList = [
     {
-      title: "Academic Background",
-      desc: "Undergraduate student in Artificial Intelligence & Data Science, driven by a deep curiosity for how computational models can understand data and solve human problems.",
-      tag: "AI & Data Science",
-      color: "bg-yellow"
+      degree: "B.Tech in Artificial Intelligence & Data Science",
+      institution: "BRACT's Vishwakarma Institute of Technology, Pune",
+      period: "2025 – 2028",
+      score: "CGPA: 9.12",
+      badgeColor: "bg-yellow"
     },
     {
-      title: "Real-World Impact",
-      desc: "Built assistive tools like the Image Captioning System for visually impaired users, SnapBudget OCR for automated expense capture, and SymptoGuard AI for early healthcare triage.",
-      tag: "Applied AI",
-      color: "bg-mint"
+      degree: "Diploma in Computer Engineering",
+      institution: "Vidya Pratishthan Polytechnic, Indapur",
+      period: "2022 – 2025",
+      score: "Percentage: 92.29%",
+      badgeColor: "bg-mint"
+    }
+  ];
+
+  const workExperiences = [
+    {
+      role: "AI Intern",
+      organization: "Codec Technologies",
+      period: "July 2026 – Present",
+      description: "Developing AI-powered applications using Python, Generative AI, and Large Language Models. Building and integrating REST APIs, AI workflows, and backend services while collaborating in an agile development environment.",
+      technologies: ["Python", "FastAPI", "Generative AI", "LLMs", "REST APIs", "Git"],
+      badgeColor: "bg-yellow",
+      accentBorder: "border-yellow"
     },
     {
-      title: "Software Craftsmanship",
-      desc: "Comfortable spanning algorithm design in C++ and Python through to polished, responsive frontend user interfaces using React and modern CSS systems.",
-      tag: "Full-Stack & Systems",
-      color: "bg-lavender"
-    },
-    {
-      title: "Continuous Exploration",
-      desc: "Active hackathon competitor (HackArena 2026), continuous learner certified in Agentic AI and DevOps pipelines, and dedicated open-source contributor.",
-      tag: "Growth Mindset",
-      color: "bg-pink"
+      role: "Data Analytics Intern",
+      organization: "Excellent Software Services",
+      period: "June 2024 – July 2024",
+      description: "Performed data preprocessing and Exploratory Data Analysis on a dataset containing more than 4,500 sales records using Python, Pandas, and NumPy. Developed an interactive Power BI dashboard to visualize KPIs, sales performance, and business insights.",
+      technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter", "Power BI"],
+      badgeColor: "bg-mint",
+      accentBorder: "border-mint"
     }
   ];
 
@@ -42,16 +53,16 @@ export default function About() {
           MY DEVELOPER STORY
         </h2>
         <p className="mt-2 text-sm sm:text-base text-plum/70 font-mono max-w-md mx-auto">
-          "Every bug fixed is a lesson learned; every project is an idea brought to life."
+          "Building intelligent, full-stack solutions combining ML, GenAI, and robust software engineering."
         </p>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         
-        {/* Left Column: Notebook Page Card */}
+        {/* Left Column: Notebook Page Card (Bio & Education) */}
         <div className="lg:col-span-7 bg-white border-2 border-plum rounded-3xl p-6 sm:p-9 shadow-playful-lg relative">
           
-          {/* Notebook Spiral / Binder Holes (Visual Touch) */}
+          {/* Notebook Binder Holes (Visual Accent) */}
           <div className="absolute top-4 left-4 right-4 flex justify-between pointer-events-none opacity-40">
             {[...Array(6)].map((_, i) => (
               <span key={i} className="w-3 h-3 rounded-full border border-plum bg-cream"></span>
@@ -63,33 +74,68 @@ export default function About() {
 
           <div className="space-y-4 text-sm sm:text-base text-plum/90 leading-relaxed font-sans pt-2">
             <p className="first-letter:text-4xl first-letter:font-black first-letter:text-pink-dark first-letter:float-left first-letter:mr-2">
-              Hello! I'm <strong>Anushka Pise</strong>, an Artificial Intelligence & Data Science student with a passionate drive for engineering practical, impactful software solutions.
+              Hello! I'm <strong>Anushka Pise</strong>, an Artificial Intelligence and Data Science undergraduate at <strong>BRACT's Vishwakarma Institute of Technology, Pune</strong>. I enjoy building intelligent, full-stack applications that combine machine learning, generative AI, retrieval-augmented generation (RAG), and modern software engineering.
             </p>
             <p>
-              I believe artificial intelligence reaches its true potential when it is placed directly into the hands of real people to solve genuine challenges. That philosophy drove me to build an <strong>Image Captioning System</strong> providing real-time audio scene descriptions for visually impaired users, <strong>SnapBudget</strong> to streamline personal finance via OCR, and <strong>SymptoGuard AI</strong> for intelligent healthcare symptom assistance.
+              My development experience spans end-to-end AI applications: from recruitment ranking intelligence with Sentence Transformers and FAISS in <strong>IntelliHire</strong>, to grounded document retrieval in <strong>TEXTA</strong> (earning Best Presentation recognition at the ICSMRK Conference), and multimodal food freshness classification in <strong>FoodFresh AI</strong>.
             </p>
             <p>
-              My technical toolkit blends strong programming foundations in <strong>Python, C++, Java, and JavaScript</strong> with specialized expertise in <strong>Machine Learning, Computer Vision, and modern React web architecture</strong>.
+              Through internships at <strong>Codec Technologies</strong> (AI Intern) and <strong>Excellent Software Services</strong> (Data Analytics Intern), I've honed the ability to architect fast FastAPI backends, build responsive React interfaces, design robust database schemas, and deploy scalable AI workflows.
             </p>
           </div>
 
-          {/* Hand-drawn style note callout */}
+          {/* Core Philosophy Callout */}
           <div className="mt-6 p-4 rounded-2xl border-2 border-dashed border-plum/30 bg-cream flex items-start gap-3">
             <Sparkles className="w-5 h-5 text-pink-dark shrink-0 mt-0.5" />
             <div>
-              <span className="font-mono text-xs font-bold uppercase text-plum block">Core Philosophy:</span>
+              <span className="font-mono text-xs font-bold uppercase text-plum block">Core Engineering Philosophy:</span>
               <p className="text-xs sm:text-sm text-plum/80 font-hand text-base sm:text-lg leading-snug">
-                Turning complex AI models into friendly, accessible tools that make everyday tasks simpler and more empowering.
+                Turning complex deep learning models and RAG architectures into fast, accessible, and explainable tools that solve real problems.
               </p>
+            </div>
+          </div>
+
+          {/* Education Subsection */}
+          <div className="mt-8 pt-6 border-t-2 border-dashed border-plum/20">
+            <div className="flex items-center gap-2 mb-4">
+              <GraduationCap className="w-4 h-4 text-plum" />
+              <h3 className="font-extrabold text-base text-plum uppercase tracking-wider font-mono">
+                Academic Background
+              </h3>
+            </div>
+
+            <div className="space-y-3.5">
+              {educationList.map((edu) => (
+                <div 
+                  key={edu.degree}
+                  className="p-4 rounded-2xl border-2 border-plum bg-cream/50 shadow-playful-sm hover:shadow-playful transition-all"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-1">
+                    <span className={`text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full border border-plum ${edu.badgeColor} text-plum`}>
+                      {edu.score}
+                    </span>
+                    <span className="text-xs font-mono font-bold text-plum/60 flex items-center gap-1">
+                      <Calendar className="w-3 h-3" />
+                      {edu.period}
+                    </span>
+                  </div>
+                  <h4 className="font-bold text-sm text-plum">
+                    {edu.degree}
+                  </h4>
+                  <p className="text-xs text-plum/70 font-medium mt-0.5">
+                    {edu.institution}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
 
         </div>
 
-        {/* Right Column: Key Pillars & Verified Developer Badge */}
-        <div className="lg:col-span-5 flex flex-col gap-5">
+        {/* Right Column: Work Experience & Verified Developer Card */}
+        <div className="lg:col-span-5 flex flex-col gap-6">
           
-          {/* Verified Developer Card with real photo & credentials */}
+          {/* Verified Developer Card */}
           <div className="bg-cream border-2 border-plum rounded-3xl p-5 shadow-playful flex items-center gap-4">
             <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl border-2 border-plum overflow-hidden shrink-0 shadow-playful-sm bg-slate-100">
               <img
@@ -105,28 +151,60 @@ export default function About() {
                 <span>Verified AI Developer</span>
               </div>
               <h3 className="font-bold text-base text-plum leading-snug">Anushka Pise</h3>
-              <p className="text-xs text-plum/70 font-mono">B.Tech in AI & Data Science</p>
+              <p className="text-xs text-plum/70 font-mono">B.Tech in AI & Data Science • VIT Pune</p>
             </div>
           </div>
 
-          {/* 4 Story Pillars */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            {storyPoints.map((point) => (
-              <div 
-                key={point.title}
-                className="bg-white border-2 border-plum rounded-2xl p-4 shadow-playful-sm hover:shadow-playful hover:-translate-y-0.5 transition-all"
-              >
-                <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-plum ${point.color} text-plum inline-block mb-2`}>
-                  {point.tag}
-                </span>
-                <h4 className="font-bold text-sm text-plum mb-1">
-                  {point.title}
-                </h4>
-                <p className="text-xs text-plum/75 leading-relaxed">
-                  {point.desc}
-                </p>
+          {/* Work Experience Subsection */}
+          <div className="bg-white border-2 border-plum rounded-3xl p-6 shadow-playful">
+            <div className="flex items-center justify-between pb-3 mb-4 border-b-2 border-dashed border-plum/20">
+              <div className="flex items-center gap-2">
+                <Briefcase className="w-4 h-4 text-plum" />
+                <h3 className="font-extrabold text-base text-plum uppercase tracking-wider font-mono">
+                  Work Experience
+                </h3>
               </div>
-            ))}
+              <span className="text-[11px] font-mono font-bold px-2 py-0.5 bg-yellow rounded-full border border-plum text-plum">
+                2 Internships
+              </span>
+            </div>
+
+            <div className="space-y-4">
+              {workExperiences.map((exp) => (
+                <div 
+                  key={exp.role + exp.organization}
+                  className="p-4 rounded-2xl border-2 border-plum/25 bg-cream/40 hover:bg-white hover:border-plum hover:shadow-playful-sm transition-all"
+                >
+                  <div className="flex items-center justify-between gap-2 mb-1.5">
+                    <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-plum ${exp.badgeColor} text-plum`}>
+                      {exp.role}
+                    </span>
+                    <span className="text-[11px] font-mono text-plum/60 font-bold">
+                      {exp.period}
+                    </span>
+                  </div>
+
+                  <h4 className="font-bold text-sm text-plum mb-1">
+                    {exp.organization}
+                  </h4>
+
+                  <p className="text-xs text-plum/80 leading-relaxed mb-3">
+                    {exp.description}
+                  </p>
+
+                  <div className="flex flex-wrap gap-1">
+                    {exp.technologies.map((tech) => (
+                      <span 
+                        key={tech}
+                        className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-white border border-plum/20 text-plum/80"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
 
         </div>

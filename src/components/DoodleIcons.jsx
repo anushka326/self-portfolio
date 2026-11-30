@@ -98,9 +98,74 @@ export const SparkleDoodle = ({ className = "w-4 h-4", color = "currentColor" })
   </svg>
 );
 
-export const BinaryDoodle = ({ className = "w-10 h-6", color = "currentColor" }) => (
+export const BinaryDoodle = ({ className = "w-10 h-6", color = "currentColor", code = "0101" }) => (
   <svg viewBox="0 0 64 32" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
-    <text x="32" y="22" textAnchor="middle" fill={color} stroke="none" fontFamily="'JetBrains Mono', monospace" fontSize="14" fontWeight="bold">0101</text>
+    <text x="32" y="22" textAnchor="middle" fill={color} stroke="none" fontFamily="'JetBrains Mono', monospace" fontSize="14" fontWeight="bold">{code}</text>
+  </svg>
+);
+
+export const CurlyBracesDoodle = ({ className = "w-7 h-7", color = "currentColor" }) => (
+  <svg viewBox="0 0 48 36" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M16 6C12 6 10 9 10 14C10 16 8 18 5 18C8 18 10 20 10 22C10 27 12 30 16 30" />
+    <path d="M32 6C36 6 38 9 38 14C38 16 40 18 43 18C40 18 38 20 38 22C38 27 36 30 32 30" />
+    <circle cx="24" cy="18" r="1.5" fill={color} stroke="none" />
+  </svg>
+);
+
+export const ComputerDoodle = ({ className = "w-7 h-7", color = "currentColor" }) => (
+  <svg viewBox="0 0 48 48" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <rect x="6" y="8" width="36" height="24" rx="3" />
+    <line x1="12" y1="15" x2="22" y2="15" strokeWidth="2" />
+    <line x1="12" y1="20" x2="30" y2="20" strokeWidth="2" />
+    <circle cx="34" cy="15" r="1.5" fill={color} stroke="none" />
+    <path d="M24 32V38" strokeWidth="2.5" />
+    <path d="M16 38H32" strokeWidth="2.5" />
+  </svg>
+);
+
+export const NeuralNetDoodle = ({ className = "w-7 h-7", color = "currentColor" }) => (
+  <svg viewBox="0 0 48 48" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <line x1="12" y1="14" x2="24" y2="24" strokeDasharray="2 2" />
+    <line x1="12" y1="34" x2="24" y2="24" strokeDasharray="2 2" />
+    <line x1="24" y1="24" x2="36" y2="14" strokeDasharray="2 2" />
+    <line x1="24" y1="24" x2="36" y2="34" strokeDasharray="2 2" />
+    <circle cx="12" cy="14" r="3" fill={color} fillOpacity="0.2" />
+    <circle cx="12" cy="34" r="3" fill={color} fillOpacity="0.2" />
+    <circle cx="24" cy="24" r="3.5" fill={color} fillOpacity="0.3" />
+    <circle cx="36" cy="14" r="3" fill={color} fillOpacity="0.2" />
+    <circle cx="36" cy="34" r="3" fill={color} fillOpacity="0.2" />
+  </svg>
+);
+
+export const CloudDoodle = ({ className = "w-7 h-7", color = "currentColor" }) => (
+  <svg viewBox="0 0 48 36" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M12 24H36C40 24 43 21 43 17.5C43 14 40 12 36.5 12C35.5 8 31.5 6 26.5 6C21 6 17 9.5 16 13C12.5 13.5 9 16 9 19.5C9 22.5 10.5 24 12 24Z" />
+    <line x1="18" y1="28" x2="17" y2="30" strokeWidth="2" />
+    <line x1="26" y1="28" x2="25" y2="31" strokeWidth="2" />
+    <line x1="34" y1="28" x2="33" y2="30" strokeWidth="2" />
+  </svg>
+);
+
+export const CursorDoodle = ({ className = "w-6 h-6", color = "currentColor" }) => (
+  <svg viewBox="0 0 36 36" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M8 6L14 27L18 20L25 24L28 19L21 16L27 12L8 6Z" />
+    <line x1="28" y1="7" x2="31" y2="5" strokeWidth="2" />
+    <line x1="29" y1="12" x2="32" y2="13" strokeWidth="2" />
+  </svg>
+);
+
+export const KeyboardDoodle = ({ className = "w-8 h-6", color = "currentColor" }) => (
+  <svg viewBox="0 0 48 32" fill="none" stroke={color} strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <rect x="4" y="6" width="40" height="20" rx="3" />
+    <line x1="9" y1="11" x2="13" y2="11" strokeWidth="2" />
+    <line x1="17" y1="11" x2="21" y2="11" strokeWidth="2" />
+    <line x1="25" y1="11" x2="29" y2="11" strokeWidth="2" />
+    <line x1="33" y1="11" x2="39" y2="11" strokeWidth="2" />
+    <line x1="9" y1="16" x2="14" y2="16" strokeWidth="2" />
+    <line x1="18" y1="16" x2="22" y2="16" strokeWidth="2" />
+    <line x1="26" y1="16" x2="30" y2="16" strokeWidth="2" />
+    <line x1="34" y1="16" x2="39" y2="16" strokeWidth="2" />
+    <line x1="14" y1="21" x2="32" y2="21" strokeWidth="2.5" />
   </svg>
 );
 
@@ -138,5 +203,11 @@ export const GithubIcon = ({ className = "w-4 h-4", color = "currentColor" }) =>
 export const LinkedinIcon = ({ className = "w-4 h-4", color = "currentColor" }) => (
   <svg viewBox="0 0 24 24" fill={color} className={className}>
     <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+  </svg>
+);
+
+export const LeetCodeIcon = ({ className = "w-4 h-4", color = "currentColor" }) => (
+  <svg viewBox="0 0 24 24" fill={color} className={className}>
+    <path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.247 2.198 5.864 2.178 8.082-.045l3.666-3.666a1.378 1.378 0 0 0-1.95-1.95l-3.667 3.667a3.02 3.02 0 0 1-4.244.025l-4.277-4.193a3.256 3.256 0 0 1-.718-1.025 3.398 3.398 0 0 1-.035-1.307 3.064 3.064 0 0 1 .684-1.185l3.854-4.126 5.406-5.788A1.374 1.374 0 0 0 13.483 0zm2.75 8.75a1.378 1.378 0 0 0-1.378 1.378v3.667a1.378 1.378 0 0 0 2.756 0v-3.667a1.378 1.378 0 0 0-1.378-1.378z" />
   </svg>
 );

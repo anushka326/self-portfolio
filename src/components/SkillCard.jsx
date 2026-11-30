@@ -1,5 +1,5 @@
 import React from 'react';
-import { Code, Brain, Layout, Wrench, CheckCircle } from 'lucide-react';
+import { Code, Brain, Cpu, Layout, Database, Wrench, BookOpen } from 'lucide-react';
 
 export default function SkillCard({ category }) {
   const { title, tagline, accent, skills } = category;
@@ -7,8 +7,11 @@ export default function SkillCard({ category }) {
   const iconMap = {
     programming: Code,
     "ai-ml": Brain,
-    "web-dev": Layout,
+    "ai-frameworks": Cpu,
+    "backend-frontend": Layout,
+    databases: Database,
     tools: Wrench,
+    "core-cs": BookOpen,
   };
 
   const IconComponent = iconMap[category.id] || Code;
@@ -25,7 +28,7 @@ export default function SkillCard({ category }) {
       
       {/* Category Header */}
       <div className="flex items-center gap-3 mb-4 pb-3 border-b-2 border-dashed border-plum/20">
-        <div className={`w-10 h-10 rounded-2xl border-2 flex items-center justify-center shadow-playful-sm ${headerColors[accent]}`}>
+        <div className={`w-10 h-10 rounded-2xl border-2 flex items-center justify-center shadow-playful-sm ${headerColors[accent] || "bg-yellow text-plum border-plum"}`}>
           <IconComponent className="w-5 h-5" />
         </div>
         <div>

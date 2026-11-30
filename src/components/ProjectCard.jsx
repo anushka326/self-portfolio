@@ -35,6 +35,8 @@ export default function ProjectCard({ project }) {
     pink: "bg-pink text-plum",
   };
 
+  const isOngoing = status === 'Ongoing';
+
   const handleConfetti = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = (rect.left + rect.width / 2) / window.innerWidth;
@@ -69,9 +71,22 @@ export default function ProjectCard({ project }) {
         </div>
 
         {/* Status indicator */}
-        <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-300">
-          <CheckCircle2 className="w-3 h-3 text-emerald-600" />
-          {status}
+        <span className={`inline-flex items-center gap-1 text-[11px] font-mono font-bold px-2.5 py-0.5 rounded-full ${
+          isOngoing
+            ? 'bg-amber-100 text-amber-900 border border-amber-300'
+            : 'bg-emerald-50 text-emerald-800 border border-emerald-300'
+        }`}>
+          {isOngoing ? (
+            <>
+              <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+              <span>Ongoing</span>
+            </>
+          ) : (
+            <>
+              <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+              <span>{status}</span>
+            </>
+          )}
         </span>
       </div>
 
@@ -143,11 +158,11 @@ export default function ProjectCard({ project }) {
           </a>
         ) : (
           <div 
-            title="Repository link being published soon"
+            title={isOngoing ? "Project actively under development" : "Repository link being published soon"}
             className="flex-1 inline-flex items-center justify-center gap-1.5 text-xs font-bold py-2.5 px-4 rounded-xl border-2 border-dashed border-plum/30 bg-cream/70 text-plum/60 cursor-not-allowed"
           >
             <AlertCircle className="w-3.5 h-3.5" />
-            <span>GitHub Soon</span>
+            <span>{isOngoing ? "Ongoing R&D" : "GitHub Soon"}</span>
           </div>
         )}
 
@@ -163,10 +178,10 @@ export default function ProjectCard({ project }) {
           </a>
         ) : (
           <div 
-            title="Demo instance undergoing deployment"
+            title={isOngoing ? "Demo planned following milestone release" : "Demo instance undergoing deployment"}
             className="flex-1 inline-flex items-center justify-center gap-1.5 text-xs font-bold py-2.5 px-4 rounded-xl border-2 border-dashed border-plum/30 bg-cream/70 text-plum/60 cursor-not-allowed"
           >
-            <span>Demo Soon</span>
+            <span>{isOngoing ? "Demo in Progress" : "Demo Soon"}</span>
           </div>
         )}
       </div>

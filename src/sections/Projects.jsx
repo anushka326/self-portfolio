@@ -1,23 +1,48 @@
 import React, { useState } from 'react';
 import { projects } from '../data/projects';
 import ProjectCard from '../components/ProjectCard';
-import { Sword, Sparkles, Filter } from 'lucide-react';
+import { Sword, Sparkles } from 'lucide-react';
 
 export default function Projects() {
   const [filter, setFilter] = useState('all');
 
   const categories = [
     { id: 'all', label: 'All Quests' },
-    { id: 'ai', label: 'AI & Vision' },
-    { id: 'web', label: 'Web & FinTech' },
-    { id: 'systems', label: 'Systems & Core' },
+    { id: 'ai', label: 'GenAI & RAG' },
+    { id: 'vision', label: 'Vision & Multimodal' },
+    { id: 'fullstack', label: 'Full-Stack & Systems' },
   ];
 
   const filteredProjects = projects.filter((project) => {
     if (filter === 'all') return true;
-    if (filter === 'ai') return project.category.toLowerCase().includes('ai') || project.category.toLowerCase().includes('vision') || project.category.toLowerCase().includes('health');
-    if (filter === 'web') return project.category.toLowerCase().includes('web') || project.category.toLowerCase().includes('fin');
-    if (filter === 'systems') return project.category.toLowerCase().includes('systems') || project.technologies.includes('C++');
+    if (filter === 'ai') {
+      return (
+        project.category.includes('AI') || 
+        project.category.includes('RAG') || 
+        project.category.includes('Agent') ||
+        project.technologies.includes('LLMs') ||
+        project.technologies.includes('Gemini API')
+      );
+    }
+    if (filter === 'vision') {
+      return (
+        project.category.includes('Vision') || 
+        project.category.includes('Multimodal') ||
+        project.technologies.includes('Computer Vision') ||
+        project.technologies.includes('GroundingDINO') ||
+        project.technologies.includes('CNN')
+      );
+    }
+    if (filter === 'fullstack') {
+      return (
+        project.category.includes('Full-Stack') || 
+        project.category.includes('Systems') || 
+        project.category.includes('Web') ||
+        project.category.includes('Sustainability') ||
+        project.technologies.includes('C++') ||
+        project.technologies.includes('React')
+      );
+    }
     return true;
   });
 
@@ -67,7 +92,7 @@ export default function Projects() {
         <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-white border-2 border-plum shadow-playful-sm text-xs font-mono text-plum">
           <Sparkles className="w-4 h-4 text-pink-dark" />
           <span className="font-bold">Next Quest:</span>
-          <span className="text-plum/80">Exploring Agentic Multi-Model LLM Orchestration workflows.</span>
+          <span className="text-plum/80">Advancing Scholarly Study Smart Agent and multi-modal AI architectures.</span>
         </div>
       </div>
 
