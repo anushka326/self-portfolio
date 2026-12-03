@@ -1,5 +1,6 @@
 import React from 'react';
 import { Award, ExternalLink, Calendar, CheckCircle2 } from 'lucide-react';
+import TiltCard from './TiltCard';
 
 export default function AchievementCard({ achievement }) {
   const {
@@ -23,7 +24,7 @@ export default function AchievementCard({ achievement }) {
   };
 
   return (
-    <div className="group relative flex flex-col h-full bg-white border-2 border-plum rounded-3xl p-5 sm:p-6 shadow-playful hover:shadow-playful-lg hover:-translate-y-1.5 transition-all duration-300 overflow-hidden">
+    <TiltCard className="group flex flex-col h-full bg-white border-2 border-plum rounded-3xl p-5 sm:p-6 shadow-playful hover:shadow-playful-lg transition-shadow duration-300">
       
       {/* Top Badge Stamp - Compact & cleanly spaced, guaranteed not to overflow */}
       <div className="flex items-center justify-between gap-2 mb-4 pb-3 border-b-2 border-dashed border-plum/20">
@@ -83,6 +84,6 @@ export default function AchievementCard({ achievement }) {
         )}
       </div>
 
-    </div>
+    </TiltCard>
   );
 }

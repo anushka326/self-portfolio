@@ -1,7 +1,7 @@
 /**
  * Achievements Data Model - "Unlocked Badges"
  * Sourced strictly from verified credentials, IEEE research publications,
- * conference recognitions, and hackathon milestones.
+ * and conference recognitions.
  */
 
 export const achievements = [
@@ -51,36 +51,6 @@ export const achievements = [
     icon: "award"
   },
   {
-    id: "agentic-ai",
-    badgeCode: "WORKSHOP",
-    badgeName: "Agentic AI Workshop",
-    title: "ProgressionSchool Certified Agentic AI Workshop",
-    organization: "ProgressionSchool",
-    year: "2025",
-    type: "Workshop Certification",
-    description: "Hands-on certification in Agentic AI systems, focusing on intelligent agent loops, tool use, prompt chaining, and autonomous task execution.",
-    credentialUrl: "https://www.progressionschool.com/",
-    actionLabel: "View Credential",
-    themeColor: "yellow",
-    accentHex: "#FFE49B",
-    icon: "award"
-  },
-  {
-    id: "deloitte-analytics",
-    badgeCode: "SIMULATION",
-    badgeName: "Enterprise Analytics",
-    title: "Data Analytics Job Simulation",
-    organization: "Deloitte Australia / Forage",
-    year: "2025",
-    type: "Industry Simulation",
-    description: "Completed real-world enterprise data analytics modules: data wrangling, quality optimization, exploratory statistical analysis, and executive dashboard communication.",
-    credentialUrl: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_68b02ad9670d86f84c863690_1757013799155_completion_certificate.pdf",
-    actionLabel: "View Forage Certificate",
-    themeColor: "mint",
-    accentHex: "#BCE8D5",
-    icon: "chart"
-  },
-  {
     id: "azure-devops",
     badgeCode: "DEVOPS",
     badgeName: "DevOps & CI/CD",
@@ -94,20 +64,5 @@ export const achievements = [
     themeColor: "lavender",
     accentHex: "#DCCBFF",
     icon: "shield-check"
-  },
-  {
-    id: "hackarena",
-    badgeCode: "HACKATHON",
-    badgeName: "Hackathon Builder",
-    title: "HackArena 2026 Hackathon Contender",
-    organization: "HackArena / CodeCrew Team",
-    year: "2026",
-    type: "Hackathon Milestone",
-    description: "Built and submitted SnapBudget OCR in an intensive hackathon sprint, transforming paper receipts into categorized personal financial intelligence.",
-    credentialUrl: "https://github.com/PratikshaDharne/hackarena26-CodeCrew",
-    actionLabel: "View Hackathon Repo",
-    themeColor: "pink",
-    accentHex: "#F7B8CC",
-    icon: "trophy"
   }
 ];

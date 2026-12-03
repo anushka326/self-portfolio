@@ -74,6 +74,10 @@ export default {
           "0%, 100%": { transform: "rotate(-3deg)" },
           "50%": { transform: "rotate(3deg)" },
         },
+        blink: {
+          "0%, 100%": { opacity: "1" },
+          "50%": { opacity: "0" },
+        },
       },
       animation: {
         float: "float 4s ease-in-out infinite",
@@ -81,6 +85,7 @@ export default {
         "gentle-pulse": "gentlePulse 3s ease-in-out infinite",
         sparkle: "sparkle 2.5s ease-in-out infinite",
         wiggle: "wiggle 1.5s ease-in-out infinite",
+        blink: "blink 1s step-end infinite",
       },
     },
   },

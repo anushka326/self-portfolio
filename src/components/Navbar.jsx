@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
 import { FlowerDoodle } from './DoodleIcons';
 
 const NAV_LINKS = [
@@ -19,24 +20,47 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 30);
-
-      // Track active section based on scroll position
-      const scrollPosition = window.scrollY + 200;
-      for (const link of NAV_LINKS) {
-        const section = document.getElementById(link.id);
-        if (section) {
-          const top = section.offsetTop;
-          const height = section.offsetHeight;
-          if (scrollPosition >= top && scrollPosition < top + height) {
-            setActiveSection(link.id);
-            break;
-          }
-        }
-      }
     };
 
+    handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  useEffect(() => {
+    const observed = new Set();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      {
+        rootMargin: '-45% 0px -45% 0px',
+        threshold: 0,
+      }
+    );
+
+    const observeNavSections = () => {
+      NAV_LINKS.forEach((link) => {
+        const section = document.getElementById(link.id);
+        if (section && !observed.has(section)) {
+          observed.add(section);
+          observer.observe(section);
+        }
+      });
+    };
+
+    observeNavSections();
+    const mutationObserver = new MutationObserver(observeNavSections);
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
+    return () => {
+      observer.disconnect();
+      mutationObserver.disconnect();
+    };
   }, []);
 
   return (
@@ -50,7 +74,7 @@ export default function Navbar() {
         {/* Brand / Logo */}
         <a 
           href="#hero" 
-          className="flex items-center gap-2 group cursor-pointer focus:outline-none"
+          className="flex items-center gap-2 group cursor-pointer rounded-full"
           aria-label="Anushka Pise - Home"
         >
           <div className="w-8 h-8 rounded-full bg-pink border border-plum flex items-center justify-center transform group-hover:rotate-12 transition-transform shadow-playful-sm">
@@ -69,13 +93,20 @@ export default function Navbar() {
               <a
                 key={link.id}
                 href={link.href}
-                className={`relative px-3 py-1.5 rounded-full text-xs lg:text-sm font-bold tracking-wide transition-all duration-200 ${
+                className={`relative px-3 py-1.5 rounded-full text-xs lg:text-sm font-bold tracking-wide transition-colors duration-200 ${
                   isActive
-                    ? 'bg-plum text-white shadow-playful-sm translate-y-[-1px]'
+                    ? 'text-white'
                     : 'text-plum hover:bg-lavender/60 hover:text-plum'
                 }`}
               >
-                {link.name}
+                {isActive && (
+                  <motion.span
+                    layoutId="navbar-active-pill"
+                    transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    className="absolute inset-0 rounded-full bg-plum shadow-playful-sm -z-10"
+                  />
+                )}
+                <span className="relative z-10">{link.name}</span>
               </a>
             );
           })}
@@ -93,8 +124,9 @@ export default function Navbar() {
 
         {/* Mobile Hamburger Button */}
         <button
+          type="button"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="md:hidden flex flex-col justify-center items-center w-9 h-9 rounded-full border-2 border-plum bg-cream shadow-playful-sm p-1.5 focus:outline-none"
+          className="md:hidden flex flex-col justify-center items-center w-9 h-9 rounded-full border-2 border-plum bg-cream shadow-playful-sm p-1.5"
           aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
           aria-expanded={isMobileMenuOpen}
         >
@@ -131,14 +163,15 @@ export default function Navbar() {
               ))}
             </nav>
 
-            <a
-              href="/Resume.pdf"
-              download="Anushka_Resume.pdf"
-              onClick={() => setIsMobileMenuOpen(false)}
-              className="mt-3 text-center py-2.5 rounded-xl font-bold text-sm border-2 border-plum bg-yellow hover:bg-yellow-dark text-plum shadow-playful-sm"
+            <button
+              type="button"
+              disabled
+              aria-disabled="true"
+              title="Resume download is currently disabled"
+              className="mt-3 text-center py-2.5 rounded-xl font-bold text-sm border-2 border-dashed border-plum/40 bg-cream/80 text-plum/50 shadow-playful-sm cursor-not-allowed opacity-70"
             >
               📄 Download Resume
-            </a>
+            </button>
           </div>
         </div>
       )}

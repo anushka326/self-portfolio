@@ -27,7 +27,10 @@ export default function Footer() {
           <div className="w-16 h-16 rounded-2xl border-2 border-plum bg-pink overflow-hidden shadow-playful-sm p-1">
             <img
               src="/images/anushka-mascot.png"
-              alt="Anushka Mascot"
+              alt="Anushka Pise developer mascot avatar"
+              width={64}
+              height={64}
+              loading="lazy"
               className="w-full h-full object-cover object-top rounded-xl"
             />
           </div>

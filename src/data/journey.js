@@ -40,57 +40,46 @@ export const journeyMilestones = [
   },
   {
     step: "04",
-    year: "2025",
-    title: "Assistive AI & Systems Engineering",
-    subtitle: "Image Captioning System & AeroSlot Scheduler",
-    category: "Project Breakthroughs",
-    description: "Built an assistive Image Captioning System for visually impaired users using CNNs and NLP with text-to-speech audio feedback. Architected the high-performance AeroSlot Scheduler using C++ constraint algorithms and Python AI.",
-    tags: ["Computer Vision", "CNN", "NLP", "C++", "Constraint Solver"],
-    themeColor: "pink",
-    accentHex: "#F7B8CC"
-  },
-  {
-    step: "05",
     year: "July 2026 – Present",
     title: "AI Intern",
     subtitle: "Codec Technologies",
     category: "Professional Experience",
     description: "Developing production AI-powered applications leveraging Python, Generative AI, and Large Language Models. Building and integrating robust FastAPI REST endpoints and AI pipelines within an agile engineering environment.",
     tags: ["Codec Technologies", "Generative AI", "LLMs", "FastAPI", "Python"],
-    themeColor: "yellow",
-    accentHex: "#FFE49B"
+    themeColor: "pink",
+    accentHex: "#F7B8CC"
   },
   {
-    step: "06",
+    step: "05",
     year: "2026",
     title: "RAG & Multimodal AI Platforms",
     subtitle: "IntelliHire, TEXTA & FoodFresh AI",
     category: "Generative AI Platforms",
     description: "Engineered IntelliHire for semantic recruitment matching with FAISS and Gemini AI, TEXTA for citation-grounded RAG document retrieval, and FoodFresh AI combining GroundingDINO, SigLIP-2, and ResNet-18 for food freshness analysis.",
     tags: ["RAG", "FAISS", "Sentence Transformers", "Gemini 2.5 Flash", "SigLIP-2"],
-    themeColor: "mint",
-    accentHex: "#BCE8D5"
+    themeColor: "yellow",
+    accentHex: "#FFE49B"
   },
   {
-    step: "07",
+    step: "06",
     year: "2026",
     title: "IEEE Publication & Conference Best Presentation",
     subtitle: "IEEE Explore & ICSMRK Conference",
     category: "Research & Recognition",
     description: "Co-authored a Machine Learning research paper published in IEEE Explore. Delivered an oral presentation on TEXTA document retrieval (RAG) at the ICSMRK Conference, earning official Best Presentation recognition.",
     tags: ["IEEE Publication", "ICSMRK Best Presentation", "RAG Research", "ML Paper"],
-    themeColor: "lavender",
-    accentHex: "#DCCBFF"
+    themeColor: "mint",
+    accentHex: "#BCE8D5"
   },
   {
-    step: "08",
+    step: "07",
     year: "2026",
     title: "Sustainability & Academic AI Agents",
     subtitle: "CarbonWise AI & Scholarly Study Smart Agent",
     category: "Full-Stack AI & Agents",
     description: "Engineered CarbonWise AI for transparent carbon footprint tracking and Gemini-powered eco-coaching (deployed live on Vercel), along with Scholarly, an autonomous study and research intelligence agent for students.",
     tags: ["CarbonWise AI", "Scholarly Agent", "Gemini API", "Full-Stack AI", "Vercel"],
-    themeColor: "pink",
-    accentHex: "#F7B8CC"
+    themeColor: "lavender",
+    accentHex: "#DCCBFF"
   }
 ];

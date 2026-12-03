@@ -86,11 +86,6 @@ All projects represent verified systems built by Anushka, presented within the g
 | **QUEST 03** | **FoodFresh AI** | Python, FastAPI, React 19, PyTorch, Transformers, GroundingDINO, SigLIP-2, ResNet-18, Scikit-learn, Groq API, Qwen, SQLite, JWT | **Completed** | Full-stack multimodal platform combining GroundingDINO detection, SigLIP-2 understanding, fine-tuned ResNet-18 freshness classification, ML shelf-life estimation, and Qwen recipe recommendations. [GitHub](https://github.com/anushka326/FoodFreshAI) |
 | **QUEST 04** | **CarbonWise AI** | React, Tailwind CSS, Node.js, Express.js, MongoDB, Gemini API, Recharts, Framer Motion, JWT | **Completed** | Modern sustainability platform calculating personal carbon footprints with transparent equations, emission analytics, Gemini AI eco-coach, and reduction challenges. [GitHub](https://github.com/anushka326/CarbonWise-AI) • [Live Demo](https://carbon-wise-ai-six.vercel.app) |
 | **QUEST 05** | **Scholarly — Study Smart Agent** | React, Tailwind CSS, Python, FastAPI, LLMs, AI Agents, Vector Search | **Completed** | Intelligent autonomous study and research agent for curriculum ingestion, interactive conceptual Q&A tutoring, and academic paper summarization. [GitHub](https://github.com/anushka326/scholarly-study-smart-agent) |
-| **QUEST 06** | **AeroSlot Scheduler** | C++, Python, AI Algorithms, Data Structures | **Completed** | Advanced airport slot scheduling platform featuring a high-performance C++ algorithmic solver and Python delay-propagation AI modules. [GitHub](https://github.com/anushka326/aeroslot-scheduler) |
-| **QUEST 07** | **SymptoGuard AI** | Python, Machine Learning, NLP, FastAPI | **Completed** | Intelligent healthcare triage assistant analyzing user-reported symptoms to suggest potential conditions with precautionary guidance. [GitHub](https://github.com/Anushka326/Symptoms_guard_agent) |
-| **QUEST 08** | **SnapBudget OCR** | React, TypeScript, Tesseract OCR, Tailwind CSS, ML | **Completed** | Optical Character Recognition expense tracking application parsing receipt images into categorized monthly spending analytics. [GitHub](https://github.com/PratikshaDharne/hackarena26-CodeCrew) |
-| **QUEST 09** | **Image Captioning System** | Python, CNN, NLP, Flask, Text-to-Speech (TTS), OpenCV | **Completed** | Assistive vision model generating descriptive natural language captions and audio speech feedback for visually impaired individuals. |
-| **QUEST 10** | **NovaExpense** | TypeScript, React, Tailwind CSS, Data Analytics | **Completed** | High-performance personal finance tracking web application with categorized transaction logs and real-time budget thresholds. [GitHub](https://github.com/Anushka326/NovaExpense) |
 
 ---
 
@@ -113,10 +108,7 @@ Sourced directly from Anushka's verified technical experience:
 - **IEEE Research Publication (Machine Learning):** Co-authored a peer-reviewed ML research paper published in IEEE Explore. [IEEE Link](https://ieeexplore.ieee.org/document/11600017)
 - **Best Presentation Recognition (ICSMRK Conference):** Delivered an oral presentation on the TEXTA project (RAG document retrieval) and received the official Best Presentation award.
 - **IBM Full Stack Software Developer Professional Certificate:** Multi-course professional specialization through IBM & Coursera. [Credential Link](https://drive.google.com/file/d/1n0q83tjVVMvsdpMIwfSStMl2wMjE0fTZ/view?usp=drive_link)
-- **ProgressionSchool Certified Agentic AI Workshop (2025):** Agentic workflows, tool chaining, and task execution. [Credential](https://www.progressionschool.com/)
-- **Deloitte Australia Data Analytics Job Simulation (2025):** Enterprise data wrangling, quality optimization, and dashboard visualization on Forage. [Certificate](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_68b02ad9670d86f84c863690_1757013799155_completion_certificate.pdf)
 - **Learn Azure DevOps CI/CD Pipelines (2026):** Automated continuous integration, continuous delivery, and release management on Udemy. [Certificate](https://www.udemy.com/certificate/UC-c1a3ae3e-a4df-4429-bbe9-93adaa497b27/)
-- **HackArena 2026 Contender:** CodeCrew hackathon engineering milestone building SnapBudget OCR.
 
 ---
 
@@ -125,11 +117,10 @@ Sourced directly from Anushka's verified technical experience:
 1. **2022–2025 — Diploma in Computer Engineering:** Vidya Pratishthan Polytechnic, Indapur (92.29%). Core C, C++, Java, DSA, and database foundations.
 2. **June–July 2024 — Data Analytics Internship:** Excellent Software Services. EDA on 4,500+ records and interactive Power BI KPI dashboards.
 3. **2025–2028 — B.Tech in AI & Data Science:** VIT Pune (CGPA: 9.12). Advanced ML, neural models, and full-stack software development.
-4. **2025 — Assistive AI & Systems:** Image Captioning System for visually impaired users and AeroSlot Scheduler in C++.
-5. **July 2026–Present — AI Intern:** Codec Technologies. Production GenAI, LLMs, and FastAPI microservices.
-6. **2026 — RAG & Multimodal AI Platforms:** IntelliHire semantic recruitment, TEXTA RAG document intelligence, and FoodFresh AI multimodal freshness detection.
-7. **2026 — Research & Recognition:** Co-authored IEEE publication and earned Best Presentation recognition at the ICSMRK Conference.
-8. **2026 — Sustainability & Academic AI Agents:** Engineering CarbonWise AI for transparent carbon footprint tracking and Gemini-powered eco-coaching (deployed live on Vercel), alongside Scholarly, an autonomous study and research intelligence agent for students.
+4. **July 2026–Present — AI Intern:** Codec Technologies. Production GenAI, LLMs, and FastAPI microservices.
+5. **2026 — RAG & Multimodal AI Platforms:** IntelliHire semantic recruitment, TEXTA RAG document intelligence, and FoodFresh AI multimodal freshness detection.
+6. **2026 — Research & Recognition:** Co-authored IEEE publication and earned Best Presentation recognition at the ICSMRK Conference.
+7. **2026 — Sustainability & Academic AI Agents:** Engineering CarbonWise AI for transparent carbon footprint tracking and Gemini-powered eco-coaching (deployed live on Vercel), alongside Scholarly, an autonomous study and research intelligence agent for students.
 
 ---
 
@@ -156,7 +147,7 @@ self-portfolio/
 │   ├── data/
 │   │   ├── achievements.js         # Verified credentials, IEEE paper & honors
 │   │   ├── journey.js              # Timeline milestones
-│   │   ├── projects.js             # 10 verified project quests
+│   │   ├── projects.js             # 5 verified project quests
 │   │   └── skills.js               # Resume technical skills
 │   ├── pages/
 │   │   └── PortfolioPlayground.jsx # Main unified portfolio page

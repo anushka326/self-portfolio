@@ -1,10 +1,14 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
+import { motion, useInView } from 'framer-motion';
 import { projects } from '../data/projects';
 import ProjectCard from '../components/ProjectCard';
 import { Sword, Sparkles } from 'lucide-react';
+import { containerVariants, itemVariants, headingVariants, VIEWPORT_CONFIG } from '../utils/motionVariants';
 
 export default function Projects() {
   const [filter, setFilter] = useState('all');
+  const gridRef = useRef(null);
+  const isGridInView = useInView(gridRef, { once: true, amount: 0.05 });
 
   const categories = [
     { id: 'all', label: 'All Quests' },
@@ -17,16 +21,14 @@ export default function Projects() {
     if (filter === 'all') return true;
     if (filter === 'ai') {
       return (
-        project.category.includes('AI') || 
-        project.category.includes('RAG') || 
+        project.category.includes('RAG') ||
         project.category.includes('Agent') ||
-        project.technologies.includes('LLMs') ||
-        project.technologies.includes('Gemini API')
+        project.id === 'intellihire'
       );
     }
     if (filter === 'vision') {
       return (
-        project.category.includes('Vision') || 
+        project.category.includes('Vision') ||
         project.category.includes('Multimodal') ||
         project.technologies.includes('Computer Vision') ||
         project.technologies.includes('GroundingDINO') ||
@@ -35,22 +37,27 @@ export default function Projects() {
     }
     if (filter === 'fullstack') {
       return (
-        project.category.includes('Full-Stack') || 
-        project.category.includes('Systems') || 
+        project.category.includes('Full-Stack') ||
+        project.category.includes('Systems') ||
         project.category.includes('Web') ||
         project.category.includes('Sustainability') ||
-        project.technologies.includes('C++') ||
-        project.technologies.includes('React')
+        project.technologies.some((tech) => tech.toLowerCase().includes('react'))
       );
     }
     return true;
   });
 
   return (
-    <section id="projects" className="relative py-20 px-6 max-w-6xl mx-auto">
+    <section id="projects" data-bg="#F3EEFF" className="relative py-20 px-6 max-w-6xl mx-auto">
       
       {/* Section Header */}
-      <div className="text-center mb-12">
+      <motion.div
+        variants={headingVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_CONFIG}
+        className="text-center mb-12"
+      >
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-plum/30 bg-yellow text-xs font-mono font-bold text-plum mb-3 shadow-playful-sm">
           <Sword className="w-3.5 h-3.5" />
           <span>Chapter 03 // Quest Log</span>
@@ -66,6 +73,7 @@ export default function Projects() {
         <div className="flex flex-wrap justify-center gap-2 mt-8">
           {categories.map((cat) => (
             <button
+              type="button"
               key={cat.id}
               onClick={() => setFilter(cat.id)}
               className={`px-4 py-2 rounded-full text-xs font-bold font-mono transition-all border-2 border-plum ${
@@ -78,23 +86,39 @@ export default function Projects() {
             </button>
           ))}
         </div>
-      </div>
+      </motion.div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-        {filteredProjects.map((project) => (
-          <ProjectCard key={project.id} project={project} />
-        ))}
+      <div ref={gridRef}>
+        <motion.div
+          key={filter}
+          variants={containerVariants}
+          initial="hidden"
+          animate={isGridInView ? 'show' : 'hidden'}
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"
+        >
+          {filteredProjects.map((project) => (
+            <motion.div key={project.id} variants={itemVariants}>
+              <ProjectCard project={project} />
+            </motion.div>
+          ))}
+        </motion.div>
       </div>
 
       {/* Gamified Callout Footer */}
-      <div className="mt-14 text-center">
+      <motion.div
+        variants={headingVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_CONFIG}
+        className="mt-14 text-center"
+      >
         <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-white border-2 border-plum shadow-playful-sm text-xs font-mono text-plum">
           <Sparkles className="w-4 h-4 text-pink-dark" />
           <span className="font-bold">Next Quest:</span>
           <span className="text-plum/80">Advancing Scholarly Study Smart Agent and multi-modal AI architectures.</span>
         </div>
-      </div>
+      </motion.div>
 
     </section>
   );

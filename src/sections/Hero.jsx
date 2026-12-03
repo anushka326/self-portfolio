@@ -1,6 +1,10 @@
-import React, { useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
+import React, { useRef } from 'react';
+import { motion, useInView } from 'framer-motion';
 import { ArrowDown, FileText, Sparkles, Terminal } from 'lucide-react';
+import useTypewriter from '../hooks/useTypewriter';
+import useCountUp from '../hooks/useCountUp';
+import triggerConfetti from '../utils/confettiBurst';
+import MagneticButton from '../components/MagneticButton';
 import Mascot from '../components/Mascot';
 import { 
   CodeDoodle, 
@@ -16,9 +20,9 @@ const LAST_NAME = "PISE";
 // Rotating professional taglines
 const TAGLINES = [
   "AI Developer",
-  "Machine Learning Enthusiast",
-  "Problem Solver",
-  "Creative Technologist"
+  "RAG & LLM Engineer",
+  "Full-Stack Builder",
+  "ML Enthusiast"
 ];
 
 // Stagger letter variants for name animation
@@ -51,41 +55,45 @@ const letterChildVariants = {
   },
 };
 
+const PROOF_STATS = [
+  { value: 9.12, decimals: 2, label: "CGPA", bgClass: "bg-yellow-light" },
+  { value: 1, decimals: 0, label: "IEEE Publication", bgClass: "bg-mint-light" },
+  { value: 5, decimals: 0, label: "AI Projects Shipped", bgClass: "bg-lavender-light" },
+  { value: 1, decimals: 0, label: "Best Presentation Award", bgClass: "bg-pink-light" },
+];
+
+function ProofStatCard({ stat, index, isInView }) {
+  const animatedValue = useCountUp(stat.value, isInView, {
+    duration: 1500,
+    decimals: stat.decimals,
+  });
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 16 }}
+      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+      transition={{ duration: 0.5, delay: 0.1 * index, ease: "easeOut" }}
+      className={`${stat.bgClass} border-2 border-plum rounded-2xl p-3 sm:p-3.5 shadow-playful-sm text-center md:text-left`}
+    >
+      <div className="text-2xl sm:text-3xl font-black text-plum font-mono leading-none">
+        {animatedValue}
+      </div>
+      <div className="mt-1.5 text-[11px] sm:text-xs font-semibold text-plum/75 leading-tight">
+        {stat.label}
+      </div>
+    </motion.div>
+  );
+}
+
 export default function Hero() {
-  const [taglineIndex, setTaglineIndex] = useState(0);
-  const [displayedTagline, setDisplayedTagline] = useState("");
-  const [isDeleting, setIsDeleting] = useState(false);
-  const [typingSpeed, setTypingSpeed] = useState(100);
-
-  // Tagline typing effect
-  useEffect(() => {
-    const currentFullTagline = TAGLINES[taglineIndex];
-
-    const timer = setTimeout(() => {
-      if (!isDeleting) {
-        setDisplayedTagline(currentFullTagline.slice(0, displayedTagline.length + 1));
-        setTypingSpeed(85);
-
-        if (displayedTagline === currentFullTagline) {
-          setTimeout(() => setIsDeleting(true), 2000);
-        }
-      } else {
-        setDisplayedTagline(currentFullTagline.slice(0, displayedTagline.length - 1));
-        setTypingSpeed(45);
-
-        if (displayedTagline === "") {
-          setIsDeleting(false);
-          setTaglineIndex((prev) => (prev + 1) % TAGLINES.length);
-        }
-      }
-    }, typingSpeed);
-
-    return () => clearTimeout(timer);
-  }, [displayedTagline, isDeleting, taglineIndex, typingSpeed]);
+  const displayedTagline = useTypewriter(TAGLINES);
+  const proofRef = useRef(null);
+  const isProofInView = useInView(proofRef, { once: true, amount: 0.2 });
 
   return (
     <section 
       id="hero" 
+      data-bg="#FFF5EE"
       className="relative min-h-[92vh] flex items-center justify-center pt-28 md:pt-32 pb-16 px-6 overflow-hidden"
     >
       {/* Decorative Hero Doodles */}
@@ -110,8 +118,8 @@ export default function Hero() {
       <div className="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-14 items-center">
         
         {/* On Mobile: Mascot rendered on Top. On Desktop: Right side */}
-        <div className="md:hidden flex justify-center w-full">
-          <Mascot />
+        <div className="md:hidden flex justify-center w-full mb-2">
+          <Mascot className="mx-auto" />
         </div>
 
         {/* Left Column: Name & Professional Introduction */}
@@ -175,6 +183,15 @@ export default function Hero() {
             </motion.h1>
           </div>
 
+          <motion.p
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.3, duration: 0.6, ease: "easeOut" }}
+            className="text-lg italic text-plum/80 leading-relaxed mb-4 max-w-full"
+          >
+            Teaching machines to read, see and reason, for real-world problems.
+          </motion.p>
+
           {/* STEP 4: Professional Introduction & Tagline */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -190,51 +207,74 @@ export default function Hero() {
             </p>
 
             {/* Rotating Professional Tagline with Typing Effect */}
-            <div className="mt-4 inline-flex items-center gap-2 bg-white/80 border-2 border-plum px-4 py-2 rounded-2xl shadow-playful-sm font-mono text-xs sm:text-sm text-plum">
+            <div className="mt-4 inline-flex items-center gap-2 bg-white/80 border-2 border-plum px-4 py-2 rounded-2xl shadow-playful-sm font-mono text-xs sm:text-sm text-plum min-w-[min(22rem,100%)]">
               <Terminal className="w-4 h-4 text-pink-dark shrink-0" />
-              <span className="font-semibold text-plum/70">focus:</span>
-              <span className="font-bold text-plum min-h-[1.5em] inline-flex items-center">
+              <span className="font-semibold text-plum/70 shrink-0">focus:</span>
+              <span className="font-bold text-plum min-h-[1.5em] inline-flex items-center whitespace-pre">
                 {displayedTagline}
-                <span className="w-2 h-4 bg-plum ml-1 animate-blink inline-block"></span>
+                <span className="w-[3px] h-4 bg-plum ml-1 animate-blink motion-reduce:animate-none inline-block shrink-0" aria-hidden="true"></span>
               </span>
             </div>
           </motion.div>
 
-          {/* STEP 5: Interactive CTAs */}
+          {/* STEP 5: Availability Badge & Interactive CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.3, duration: 0.6 }}
-            className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto"
+            className="flex flex-col items-center md:items-start w-full"
           >
-            <a
-              href="#about"
-              className="btn-playful-primary text-sm sm:text-base py-3.5 px-7 flex items-center justify-center gap-2"
-            >
-              <span>Explore My World</span>
-              <ArrowDown className="w-4 h-4 animate-bounce" />
-            </a>
+            {/* Availability Status Badge */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mint-light border-2 border-plum shadow-playful-sm text-xs font-mono font-bold text-plum mb-4">
+              <span className="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span>Open to internships &amp; opportunities</span>
+            </div>
 
-            <a
-              href="/Resume.pdf"
-              download="Anushka_Resume.pdf"
-              className="btn-playful text-sm sm:text-base py-3.5 px-7 flex items-center justify-center gap-2"
-            >
-              <FileText className="w-4 h-4 text-plum" />
-              <span>Download Resume</span>
-            </a>
+            {/* Dual CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+              <MagneticButton disabled className="w-full sm:w-auto">
+                <button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  title="Resume download is currently disabled"
+                  onClick={(e) => triggerConfetti(e.currentTarget)}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-bold text-sm sm:text-base py-3.5 px-7 rounded-full border-2 border-dashed border-plum/40 bg-cream/80 text-plum/50 shadow-playful-sm cursor-not-allowed opacity-70"
+                >
+                  <FileText className="w-4 h-4 text-plum/50" />
+                  <span>Download Resume</span>
+                </button>
+              </MagneticButton>
+
+              <MagneticButton className="w-full sm:w-auto">
+                <a
+                  href="#projects"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-bold text-sm sm:text-base py-3.5 px-7 rounded-full border-2 border-plum bg-white hover:bg-lavender text-plum shadow-playful hover:shadow-playful-lg hover:-translate-y-1 active:translate-y-0 transition-all duration-200 cursor-pointer"
+                >
+                  <span>View Projects</span>
+                  <ArrowDown className="w-4 h-4 text-plum" />
+                </a>
+              </MagneticButton>
+            </div>
           </motion.div>
 
-          {/* Subtle social proof / quick highlight pill */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1.6, duration: 0.6 }}
-            className="mt-8 flex items-center gap-3 text-xs font-mono text-plum/60"
+          {/* STEP 6: Animated Proof Strip */}
+          <div
+            ref={proofRef}
+            className="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-2xl"
           >
-            <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-            <span>5+ Quests Completed • Certified in Agentic AI & Analytics</span>
-          </motion.div>
+            {PROOF_STATS.map((stat, index) => (
+              <ProofStatCard
+                key={stat.label}
+                stat={stat}
+                index={index}
+                isInView={isProofInView}
+              />
+            ))}
+          </div>
 
         </div>
 

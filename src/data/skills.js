@@ -33,7 +33,7 @@ export const skillCategories = [
       { name: "FAISS", level: "Vector Database", note: "Fast Similarity Search at Scale" },
       { name: "Machine Learning", level: "Predictive Models", note: "Supervised & Unsupervised Learning" },
       { name: "NLP", level: "Text Understanding", note: "Tokenization, Parsing & Sentiment" },
-      { name: "Computer Vision", level: "Visual AI", note: "Detection, Captioning & Freshness State" },
+      { name: "Computer Vision", level: "Visual AI", note: "Detection, Vision & Freshness State" },
       { name: "PyTorch & TensorFlow", level: "Deep Learning", note: "Neural Training & ResNet Fine-tuning" },
       { name: "OpenCV", level: "Vision Toolkit", note: "Image Preprocessing & OCR Pipeling" },
     ]

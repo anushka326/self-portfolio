@@ -11,7 +11,16 @@ export const projects = [
     questNumber: "QUEST 01",
     title: "IntelliHire",
     tagline: "AI Hiring and Ranking Intelligence Platform",
+    shortDescription: "Semantic AI recruitment platform matching resumes to roles with FAISS vector search and explainable Gemini AI scoring.",
     description: "A full-stack AI recruitment platform that extracts job requirements and performs semantic resume matching and candidate ranking using Sentence Transformers and FAISS, generating explainable match scores with Gemini AI.",
+    problem: "Manual resume screening is slow and struggles to evaluate semantic fit against complex role requirements.",
+    solution: "Built a full-stack recruitment platform combining Sentence Transformers, FAISS vector indexing, and Gemini AI to match and rank candidates semantically.",
+    result: "Delivers ranked candidate shortlists with explainable match scores inside a JWT-authenticated recruiter dashboard backed by MongoDB.",
+    metrics: [
+      { label: "Screening Speedup", value: "TODO: add real metric" },
+      { label: "Resumes Indexed", value: "TODO: add real metric" },
+      { label: "Match Relevance", value: "TODO: add real metric" }
+    ],
     problemSolved: "Automates manual screening bottlenecks by semantically matching candidate resumes to complex role requirements with explainable AI scoring.",
     technologies: ["React", "Tailwind CSS", "FastAPI", "Python", "MongoDB", "FAISS", "Sentence Transformers", "Gemini API", "JWT"],
     features: [
@@ -33,7 +42,16 @@ export const projects = [
     questNumber: "QUEST 02",
     title: "TEXTA — AI Document Retrieval using RAG",
     tagline: "End-to-End RAG Document Intelligence with Citations",
+    shortDescription: "Citation-backed RAG document intelligence platform with PDF parsing, Tesseract OCR fallback, and FAISS semantic search.",
     description: "An end-to-end Retrieval-Augmented Generation document retrieval platform featuring PDF text extraction, OCR fallback, chunk-level embeddings, and cosine-similarity search with citation-backed answers.",
+    problem: "Finding verified answers inside lengthy or scanned multi-page PDFs manually is time-consuming and prone to LLM hallucination without source grounding.",
+    solution: "Engineered an end-to-end RAG pipeline using PDF parsing, Tesseract OCR fallback, Sentence Transformers, FAISS cosine search, and Gemini 2.5 Flash.",
+    result: "Produces citation-backed answers across FastAPI, Node.js, and MongoDB GridFS, earning Best Presentation recognition at the ICSMRK Conference.",
+    metrics: [
+      { label: "Conference Honor", value: "Best Presentation" },
+      { label: "Retrieval Accuracy", value: "TODO: add real metric" },
+      { label: "Query Latency", value: "TODO: add real metric" }
+    ],
     problemSolved: "Enables instant, accurate extraction of domain knowledge from lengthy multi-page documents without hallucination through grounded RAG citations.",
     technologies: ["Python", "FastAPI", "React", "Node.js", "Express.js", "MongoDB", "Sentence Transformers", "FAISS", "Gemini 2.5 Flash", "Tesseract OCR"],
     features: [
@@ -55,7 +73,16 @@ export const projects = [
     questNumber: "QUEST 03",
     title: "FoodFresh AI",
     tagline: "Multimodal AI-Powered Food Intelligence Platform",
+    shortDescription: "Multimodal AI food intelligence app combining GroundingDINO, SigLIP-2, and ResNet-18 for freshness and shelf-life prediction.",
     description: "A full-stack AI platform integrating a hybrid computer vision pipeline for food detection and freshness classification, alongside machine-learning-based shelf-life prediction.",
+    problem: "Household and retail kitchens often discard edible groceries due to uncertainty around visual freshness and remaining shelf life.",
+    solution: "Combined GroundingDINO detection, SigLIP-2 understanding, a fine-tuned ResNet-18 freshness classifier, ML shelf-life regression, and a Qwen assistant via Groq API.",
+    result: "Achieves 93.68% test accuracy (93.70% macro F1, 0.0196 calibrated ECE) on 14,160 AgriFreshNET images while pairing Eat-First urgency tiers with React 19 and FastAPI.",
+    metrics: [
+      { label: "Test Accuracy", value: "93.68%" },
+      { label: "Macro F1", value: "93.70%" },
+      { label: "Calibrated ECE", value: "0.0196" }
+    ],
     problemSolved: "Combats household and retail food waste through visual freshness classification, predictive expiry modeling, and smart conversational recipe recommendations.",
     technologies: ["Python", "FastAPI", "React 19", "PyTorch", "Hugging Face Transformers", "GroundingDINO", "SigLIP-2", "ResNet-18", "Scikit-learn", "Groq API", "Qwen", "SQLite", "JWT"],
     features: [
@@ -66,6 +93,7 @@ export const projects = [
     ],
     github: "https://github.com/anushka326/FoodFreshAI",
     demo: null,
+    caseStudyUrl: "/case-study/foodfresh-ai",
     status: "Completed",
     category: "Multimodal AI & CV",
     themeColor: "mint",
@@ -77,7 +105,16 @@ export const projects = [
     questNumber: "QUEST 04",
     title: "CarbonWise AI",
     tagline: "Track. Reduce. Sustain. — Carbon Footprint Awareness Platform",
+    shortDescription: "Eco-analytics sustainability platform calculating personal carbon footprints with Gemini AI coaching and reduction challenges.",
     description: "A modern, eco-friendly sustainability platform that calculates personal carbon footprints with transparent math equations, visualizes emission analytics, delivers Gemini AI coaching, and gamifies carbon reduction challenges.",
+    problem: "Generic carbon calculators hide their formulas and offer little actionable guidance for changing everyday transport, power, or diet habits.",
+    solution: "Built a MERN sustainability platform with transparent emission equations, Recharts analytics, gamified daily challenges, and a Gemini AI eco-coach.",
+    result: "Deployed live on Vercel with interactive What-If emission scenarios, streak-based eco-challenges, and personalized reduction targets.",
+    metrics: [
+      { label: "Deployment", value: "Live on Vercel" },
+      { label: "Active Users", value: "TODO: add real metric" },
+      { label: "Challenges Logged", value: "TODO: add real metric" }
+    ],
     problemSolved: "Removes abstraction around greenhouse gas emissions by providing transparent math formulas, category trend charts, What-If scenarios, and actionable eco-habits.",
     technologies: ["React", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Gemini API", "Recharts", "Framer Motion", "JWT"],
     features: [
@@ -99,7 +136,16 @@ export const projects = [
     questNumber: "QUEST 05",
     title: "Scholarly — Study Smart Agent",
     tagline: "AI-Powered Academic Research & Study Intelligence Agent",
+    shortDescription: "Autonomous academic research and study agent distilling papers and syllabi into guided study plans and interactive Q&A.",
     description: "An intelligent autonomous study assistant and academic research agent designed to help students analyze course materials, generate structured study guides, summarize complex papers, and master key concepts through interactive Q&A.",
+    problem: "Students spend excessive time breaking down dense academic papers and lengthy syllabi before they can begin active revision.",
+    solution: "Created an autonomous study agent using FastAPI, LLMs, and vector search to ingest course materials and generate summaries, flashcards, and Q&A guidance.",
+    result: "Streamlines exam preparation and paper comprehension through structured study plans and step-by-step conceptual tutoring.",
+    metrics: [
+      { label: "Study Time Saved", value: "TODO: add real metric" },
+      { label: "Papers Summarized", value: "TODO: add real metric" },
+      { label: "User Satisfaction", value: "TODO: add real metric" }
+    ],
     problemSolved: "Accelerates academic research and revision by distilling complex papers and syllabi into interactive, structured study plans with guided AI tutoring.",
     technologies: ["React", "Tailwind CSS", "Python", "FastAPI", "LLMs", "AI Agents", "Vector Search"],
     features: [
@@ -115,115 +161,5 @@ export const projects = [
     themeColor: "lavender",
     accentHex: "#DCCBFF",
     badgeLabel: "Study Smart Agent"
-  },
-  {
-    id: "aeroslot-scheduler",
-    questNumber: "QUEST 06",
-    title: "AeroSlot Scheduler",
-    tagline: "Advanced Airport Slot Management & Scheduling Engine",
-    description: "An advanced airport slot scheduling platform featuring a high-performance C++ algorithmic solver, Python-based AI modules, and a modern frontend dashboard for air traffic operations.",
-    problemSolved: "Resolves conflicting flight runway allocations, optimizes slot utilization at congested airports, and prevents cascade delays during peak traffic windows.",
-    technologies: ["C++", "Python", "AI", "Data Structures", "Algorithms"],
-    features: [
-      "High-performance C++ slot allocation algorithm with runway constraint solving",
-      "Python AI modules predicting delay propagation and arrival buffers",
-      "Automated flight conflict detection and slot alternative recommendations",
-      "Interactive status dashboard with operational flight metrics"
-    ],
-    github: "https://github.com/anushka326/aeroslot-scheduler",
-    demo: null,
-    status: "Completed",
-    category: "AI & Systems",
-    themeColor: "yellow",
-    accentHex: "#FFE49B",
-    badgeLabel: "C++ & AI Engine"
-  },
-  {
-    id: "symptoguard-ai",
-    questNumber: "QUEST 07",
-    title: "SymptoGuard AI",
-    tagline: "Intelligent Healthcare Symptom Analysis Agent",
-    description: "An intelligent healthcare triage assistant analyzing user-reported symptoms to suggest potential medical conditions, provide preventative lifestyle insights, and recommend when to consult a physician.",
-    problemSolved: "Bridges the gap between physical discomfort and medical care by providing rational, safe, and structured symptom triage without misleading diagnoses.",
-    technologies: ["Python", "Machine Learning", "NLP", "FastAPI", "Healthcare AI"],
-    features: [
-      "Interactive symptom questionnaire and multi-factor condition analysis",
-      "Precautionary first-aid advice and doctor consultation recommendations",
-      "Severity flagging system prioritizing urgent or high-risk symptom patterns",
-      "Ethical medical disclaimer safeguards and privacy-conscious design"
-    ],
-    github: "https://github.com/Anushka326/Symptoms_guard_agent",
-    demo: null,
-    status: "Completed",
-    category: "Healthcare AI",
-    themeColor: "pink",
-    accentHex: "#F7B8CC",
-    badgeLabel: "Healthcare AI"
-  },
-  {
-    id: "snapbudget-ocr",
-    questNumber: "QUEST 08",
-    title: "SnapBudget OCR",
-    tagline: "Receipt Scanning & Smart Expense Tracking Application",
-    description: "An OCR-based financial assistant that automatically parses physical and digital receipts, extracts itemized expense data with high precision, and categorizes monthly expenditures.",
-    problemSolved: "Replaces manual budget entry with automated optical character recognition, cutting down tracking friction and delivering clear spending visibility.",
-    technologies: ["React", "TypeScript", "Tesseract OCR", "Tailwind CSS", "ML"],
-    features: [
-      "Optical character recognition engine parsing merchant names, dates, and amounts",
-      "Automated categorization algorithms for groceries, travel, dining, and utilities",
-      "Monthly financial overview with spending breakdown charts and totals",
-      "Responsive, clean UI with fast local data processing"
-    ],
-    github: "https://github.com/PratikshaDharne/hackarena26-CodeCrew",
-    demo: null,
-    status: "Completed",
-    category: "Web & Machine Learning",
-    themeColor: "mint",
-    accentHex: "#BCE8D5",
-    badgeLabel: "HackArena 2026"
-  },
-  {
-    id: "image-captioning-system",
-    questNumber: "QUEST 09",
-    title: "Image Captioning System",
-    tagline: "Assistive AI Vision & Audio Narration Platform",
-    description: "An AI-powered assistive vision system designed to generate accurate, meaningful natural language captions for visual inputs to assist visually impaired individuals, paired with text-to-speech narration.",
-    problemSolved: "Enables visually impaired individuals to perceive digital and real-world scenes through instant, accurate natural language audio descriptions.",
-    technologies: ["Python", "CNN", "NLP", "Flask", "TTS", "OpenCV"],
-    features: [
-      "CNN deep feature extraction paired with encoder-decoder language modeling",
-      "Context-aware descriptive sentence generation from complex scene images",
-      "Integrated text-to-speech (TTS) engine for immediate audio playback",
-      "Accessible web interface engineered for keyboard and screen-reader workflows"
-    ],
-    github: null,
-    demo: null,
-    status: "Completed",
-    category: "AI & Computer Vision",
-    themeColor: "lavender",
-    accentHex: "#DCCBFF",
-    badgeLabel: "Assistive AI"
-  },
-  {
-    id: "novaexpense",
-    questNumber: "QUEST 10",
-    title: "NovaExpense",
-    tagline: "Modern High-Performance Expense Management App",
-    description: "A fast, streamlined personal finance tracker built with TypeScript and React, emphasizing clean state management, categorized transaction history, and responsive visual budgeting.",
-    problemSolved: "Helps users maintain clear personal cashflow awareness through an intuitive, clutter-free budgeting experience.",
-    technologies: ["TypeScript", "React", "Tailwind CSS", "Data Analytics"],
-    features: [
-      "Structured transaction logging with fast multi-criteria filtering",
-      "Dynamic visual analytics illustrating categorical cash flow",
-      "Budget limit alerts to prevent overspending in target categories",
-      "Polished modern UI with keyboard accessibility"
-    ],
-    github: "https://github.com/Anushka326/NovaExpense",
-    demo: null,
-    status: "Completed",
-    category: "Web Development",
-    themeColor: "yellow",
-    accentHex: "#FFE49B",
-    badgeLabel: "TypeScript & React"
   }
 ];

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Code, Brain, Cpu, Layout, Database, Wrench, BookOpen } from 'lucide-react';
+import TiltCard from './TiltCard';
 
 export default function SkillCard({ category }) {
   const { title, tagline, accent, skills } = category;
@@ -24,7 +25,7 @@ export default function SkillCard({ category }) {
   };
 
   return (
-    <div className="flex flex-col bg-white border-2 border-plum rounded-3xl p-6 shadow-playful hover:shadow-playful-lg hover:-translate-y-1 transition-all duration-300">
+    <TiltCard className="flex flex-col h-full bg-white border-2 border-plum rounded-3xl p-6 shadow-playful hover:shadow-playful-lg transition-shadow duration-300">
       
       {/* Category Header */}
       <div className="flex items-center gap-3 mb-4 pb-3 border-b-2 border-dashed border-plum/20">
@@ -63,6 +64,6 @@ export default function SkillCard({ category }) {
         ))}
       </div>
 
-    </div>
+    </TiltCard>
   );
 }

@@ -1,5 +1,7 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { Sparkles, BookOpen, CheckCircle2, Briefcase, GraduationCap, Calendar } from 'lucide-react';
+import { containerVariants, itemVariants, headingVariants, VIEWPORT_CONFIG } from '../utils/motionVariants';
 
 export default function About() {
   const educationList = [
@@ -41,10 +43,16 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="relative py-20 px-6 max-w-6xl mx-auto overflow-hidden">
+    <section id="about" data-bg="#FFF0F5" className="relative py-20 px-6 max-w-6xl mx-auto overflow-hidden">
       
       {/* Section Header */}
-      <div className="text-center mb-16">
+      <motion.div
+        variants={headingVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_CONFIG}
+        className="text-center mb-16"
+      >
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-plum/30 bg-yellow text-xs font-mono font-bold text-plum mb-3 shadow-playful-sm">
           <BookOpen className="w-3.5 h-3.5" />
           <span>Chapter 01 // The Story</span>
@@ -55,12 +63,21 @@ export default function About() {
         <p className="mt-2 text-sm sm:text-base text-plum/70 font-mono max-w-md mx-auto">
           "Building intelligent, full-stack solutions combining ML, GenAI, and robust software engineering."
         </p>
-      </div>
+      </motion.div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <motion.div
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_CONFIG}
+        className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
+      >
         
         {/* Left Column: Notebook Page Card (Bio & Education) */}
-        <div className="lg:col-span-7 bg-white border-2 border-plum rounded-3xl p-6 sm:p-9 shadow-playful-lg relative">
+        <motion.div
+          variants={itemVariants}
+          className="lg:col-span-7 bg-white border-2 border-plum rounded-3xl p-6 sm:p-9 shadow-playful-lg relative"
+        >
           
           {/* Notebook Binder Holes (Visual Accent) */}
           <div className="absolute top-4 left-4 right-4 flex justify-between pointer-events-none opacity-40">
@@ -130,17 +147,23 @@ export default function About() {
             </div>
           </div>
 
-        </div>
+        </motion.div>
 
         {/* Right Column: Work Experience & Verified Developer Card */}
         <div className="lg:col-span-5 flex flex-col gap-6">
           
           {/* Verified Developer Card */}
-          <div className="bg-cream border-2 border-plum rounded-3xl p-5 shadow-playful flex items-center gap-4">
+          <motion.div
+            variants={itemVariants}
+            className="bg-cream border-2 border-plum rounded-3xl p-5 shadow-playful flex items-center gap-4"
+          >
             <div className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-2xl border-2 border-plum overflow-hidden shrink-0 shadow-playful-sm bg-slate-100">
               <img
                 src="/profile.png"
                 alt="Anushka Pise - Verified Developer Photo"
+                width={80}
+                height={80}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
               <div className="absolute bottom-0 right-0 w-4 h-4 bg-emerald-500 rounded-tl-md border-t border-l border-plum"></div>
@@ -153,10 +176,13 @@ export default function About() {
               <h3 className="font-bold text-base text-plum leading-snug">Anushka Pise</h3>
               <p className="text-xs text-plum/70 font-mono">B.Tech in AI & Data Science • VIT Pune</p>
             </div>
-          </div>
+          </motion.div>
 
           {/* Work Experience Subsection */}
-          <div className="bg-white border-2 border-plum rounded-3xl p-6 shadow-playful">
+          <motion.div
+            variants={itemVariants}
+            className="bg-white border-2 border-plum rounded-3xl p-6 shadow-playful"
+          >
             <div className="flex items-center justify-between pb-3 mb-4 border-b-2 border-dashed border-plum/20">
               <div className="flex items-center gap-2">
                 <Briefcase className="w-4 h-4 text-plum" />
@@ -205,11 +231,11 @@ export default function About() {
                 </div>
               ))}
             </div>
-          </div>
+          </motion.div>
 
         </div>
 
-      </div>
+      </motion.div>
     </section>
   );
 }

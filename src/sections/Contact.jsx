@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
+import { motion } from 'framer-motion';
 import { Mail, FileText, Check, Copy, Send } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, LeetCodeIcon } from '../components/DoodleIcons';
+import MagneticButton from '../components/MagneticButton';
+import triggerConfetti from '../utils/confettiBurst';
+import { containerVariants, itemVariants, headingVariants, VIEWPORT_CONFIG } from '../utils/motionVariants';
 
 export default function Contact() {
   const [copied, setCopied] = useState(false);
@@ -13,10 +17,16 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="relative py-20 px-6 max-w-4xl mx-auto">
+    <section id="contact" data-bg="#FDECEC" className="relative py-20 px-6 max-w-4xl mx-auto">
       
       {/* Contact Card Container */}
-      <div className="relative bg-white border-2 border-plum rounded-3xl p-8 sm:p-12 shadow-playful-lg overflow-hidden">
+      <motion.div
+        variants={headingVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT_CONFIG}
+        className="relative bg-white border-2 border-plum rounded-3xl p-8 sm:p-12 shadow-playful-lg overflow-hidden"
+      >
         
         {/* Notebook Paper ruled line background accent */}
         <div className="absolute inset-0 bg-doodle-dots pointer-events-none"></div>
@@ -69,70 +79,97 @@ export default function Contact() {
           </div>
 
           {/* Direct Action Links Grid (Email, GitHub, LinkedIn, LeetCode) */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-xl mx-auto">
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="show"
+            viewport={VIEWPORT_CONFIG}
+            className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-xl mx-auto"
+          >
             
             {/* Send Mail */}
-            <a
-              href={`mailto:${emailAddress}`}
-              className="btn-playful-primary py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
-            >
-              <Send className="w-3.5 h-3.5" />
-              <span>Email</span>
-            </a>
+            <motion.div variants={itemVariants}>
+              <MagneticButton>
+                <a
+                  href={`mailto:${emailAddress}`}
+                  className="btn-playful-primary w-full py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
+                >
+                  <Send className="w-3.5 h-3.5" />
+                  <span>Email</span>
+                </a>
+              </MagneticButton>
+            </motion.div>
 
             {/* GitHub */}
-            <a
-              href="https://github.com/anushka326"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
-            >
-              <GithubIcon className="w-3.5 h-3.5" color="#30243D" />
-              <span>GitHub</span>
-            </a>
+            <motion.div variants={itemVariants}>
+              <MagneticButton>
+                <a
+                  href="https://github.com/anushka326"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-playful w-full py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
+                >
+                  <GithubIcon className="w-3.5 h-3.5" color="#30243D" />
+                  <span>GitHub</span>
+                </a>
+              </MagneticButton>
+            </motion.div>
 
             {/* LinkedIn */}
-            <a
-              href="https://www.linkedin.com/in/anushka-p-978a8b327/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
-            >
-              <LinkedinIcon className="w-3.5 h-3.5" color="#30243D" />
-              <span>LinkedIn</span>
-            </a>
+            <motion.div variants={itemVariants}>
+              <MagneticButton>
+                <a
+                  href="https://www.linkedin.com/in/anushka-p-978a8b327/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-playful w-full py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
+                >
+                  <LinkedinIcon className="w-3.5 h-3.5" color="#30243D" />
+                  <span>LinkedIn</span>
+                </a>
+              </MagneticButton>
+            </motion.div>
 
             {/* LeetCode */}
-            <a
-              href="https://leetcode.com/u/anushka-326/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-playful py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
-            >
-              <LeetCodeIcon className="w-3.5 h-3.5" color="#30243D" />
-              <span>LeetCode</span>
-            </a>
+            <motion.div variants={itemVariants}>
+              <MagneticButton>
+                <a
+                  href="https://leetcode.com/u/anushka-326/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-playful w-full py-3 px-3 text-xs sm:text-sm flex items-center justify-center gap-1.5"
+                >
+                  <LeetCodeIcon className="w-3.5 h-3.5" color="#30243D" />
+                  <span>LeetCode</span>
+                </a>
+              </MagneticButton>
+            </motion.div>
 
-          </div>
+          </motion.div>
 
-          {/* Resume Download CTA */}
+          {/* Resume Download CTA (Disabled) */}
           <div className="mt-8 pt-6 border-t-2 border-dashed border-plum/15 flex flex-col sm:flex-row items-center justify-center gap-4">
             <span className="text-xs font-mono font-bold text-plum/70">
               Want a comprehensive look at my background?
             </span>
-            <a
-              href="/Resume.pdf"
-              download="Anushka_Resume.pdf"
-              className="inline-flex items-center gap-2 text-xs font-bold font-mono px-4 py-2 rounded-full border-2 border-plum bg-lavender hover:bg-lavender-dark text-plum shadow-playful-sm hover:translate-x-[1px] hover:translate-y-[1px] transition-all"
-            >
-              <FileText className="w-3.5 h-3.5" />
-              <span>Download Official Resume.pdf</span>
-            </a>
+            <MagneticButton disabled>
+              <button
+                type="button"
+                disabled
+                aria-disabled="true"
+                title="Resume download is currently disabled"
+                onClick={(e) => triggerConfetti(e.currentTarget)}
+                className="inline-flex items-center gap-2 text-xs font-bold font-mono px-4 py-2 rounded-full border-2 border-dashed border-plum/40 bg-cream/80 text-plum/50 shadow-playful-sm cursor-not-allowed opacity-70"
+              >
+                <FileText className="w-3.5 h-3.5" />
+                <span>Download Official Resume.pdf</span>
+              </button>
+            </MagneticButton>
           </div>
 
         </div>
 
-      </div>
+      </motion.div>
 
     </section>
   );
