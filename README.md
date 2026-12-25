@@ -243,3 +243,10 @@ The repository includes `vercel.json` configured for single-page client routing:
 <div align="center">
   <sub>© 2026 Anushka Pise. The Developer's Playground. Built with passion, curiosity, and code.</sub>
 </div>
+
+
+## Project attribution
+
+[![Maintainer](https://img.shields.io/badge/Maintainer-Anushka%20Pise-blue)](https://github.com/anushka326)
+
+Canonical repository: [anushka326/self-portfolio](https://github.com/anushka326/self-portfolio). See [copyright and attribution](COPYRIGHT.md) for ownership scope and contributor credits.
