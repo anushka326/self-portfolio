@@ -44,7 +44,7 @@ export default function About() {
 
   return (
     <section id="about" data-bg="#FFF0F5" className="relative py-20 px-6 max-w-6xl mx-auto overflow-hidden">
-      
+
       {/* Section Header */}
       <motion.div
         variants={headingVariants}
@@ -72,13 +72,13 @@ export default function About() {
         viewport={VIEWPORT_CONFIG}
         className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start"
       >
-        
+
         {/* Left Column: Notebook Page Card (Bio & Education) */}
         <motion.div
           variants={itemVariants}
           className="lg:col-span-7 bg-white border-2 border-plum rounded-3xl p-6 sm:p-9 shadow-playful-lg relative"
         >
-          
+
           {/* Notebook Binder Holes (Visual Accent) */}
           <div className="absolute top-4 left-4 right-4 flex justify-between pointer-events-none opacity-40">
             {[...Array(6)].map((_, i) => (
@@ -123,7 +123,7 @@ export default function About() {
 
             <div className="space-y-3.5">
               {educationList.map((edu) => (
-                <div 
+                <div
                   key={edu.degree}
                   className="p-4 rounded-2xl border-2 border-plum bg-cream/50 shadow-playful-sm hover:shadow-playful transition-all"
                 >
@@ -151,7 +151,7 @@ export default function About() {
 
         {/* Right Column: Work Experience & Verified Developer Card */}
         <div className="lg:col-span-5 flex flex-col gap-6">
-          
+
           {/* Verified Developer Card */}
           <motion.div
             variants={itemVariants}
@@ -197,7 +197,7 @@ export default function About() {
 
             <div className="space-y-4">
               {workExperiences.map((exp) => (
-                <div 
+                <div
                   key={exp.role + exp.organization}
                   className="p-4 rounded-2xl border-2 border-plum/25 bg-cream/40 hover:bg-white hover:border-plum hover:shadow-playful-sm transition-all"
                 >
@@ -220,7 +220,7 @@ export default function About() {
 
                   <div className="flex flex-wrap gap-1">
                     {exp.technologies.map((tech) => (
-                      <span 
+                      <span
                         key={tech}
                         className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-md bg-white border border-plum/20 text-plum/80"
                       >

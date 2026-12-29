@@ -31,10 +31,10 @@ export const journeyMilestones = [
     step: "03",
     year: "2025 – 2028",
     title: "B.Tech in Artificial Intelligence & Data Science",
-    subtitle: "BRACT's Vishwakarma Institute of Technology, Pune • CGPA: 9.12",
+    subtitle: "BRACT's Vishwakarma Institute of Technology, Pune • CGPA: 9.21",
     category: "Advanced Degree",
     description: "Pursuing specialized undergraduate degree in AI & Data Science at VIT Pune, focusing on machine learning, deep neural architectures, mathematical optimization, and advanced software systems.",
-    tags: ["VIT Pune", "AI & Data Science", "CGPA 9.12", "Machine Learning"],
+    tags: ["VIT Pune", "AI & Data Science", "CGPA 9.21", "Machine Learning"],
     themeColor: "lavender",
     accentHex: "#DCCBFF"
   },

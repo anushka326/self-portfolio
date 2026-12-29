@@ -116,7 +116,7 @@ Sourced directly from Anushka's verified technical experience:
 
 1. **2022–2025 — Diploma in Computer Engineering:** Vidya Pratishthan Polytechnic, Indapur (92.29%). Core C, C++, Java, DSA, and database foundations.
 2. **June–July 2024 — Data Analytics Internship:** Excellent Software Services. EDA on 4,500+ records and interactive Power BI KPI dashboards.
-3. **2025–2028 — B.Tech in AI & Data Science:** VIT Pune (CGPA: 9.12). Advanced ML, neural models, and full-stack software development.
+3. **2025–2028 — B.Tech in AI & Data Science:** VIT Pune (CGPA: 9.21). Advanced ML, neural models, and full-stack software development.
 4. **July 2026–Present — AI Intern:** Codec Technologies. Production GenAI, LLMs, and FastAPI microservices.
 5. **2026 — RAG & Multimodal AI Platforms:** IntelliHire semantic recruitment, TEXTA RAG document intelligence, and FoodFresh AI multimodal freshness detection.
 6. **2026 — Research & Recognition:** Co-authored IEEE publication and earned Best Presentation recognition at the ICSMRK Conference.

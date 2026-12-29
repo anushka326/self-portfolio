@@ -56,7 +56,7 @@ const letterChildVariants = {
 };
 
 const PROOF_STATS = [
-  { value: 9.12, decimals: 2, label: "CGPA", bgClass: "bg-yellow-light" },
+  { value: 9.21, decimals: 2, label: "CGPA", bgClass: "bg-yellow-light" },
   { value: 1, decimals: 0, label: "IEEE Publication", bgClass: "bg-mint-light" },
   { value: 5, decimals: 0, label: "AI Projects Shipped", bgClass: "bg-lavender-light" },
   { value: 1, decimals: 0, label: "Best Presentation Award", bgClass: "bg-pink-light" },
