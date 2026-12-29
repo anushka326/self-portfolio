@@ -54,7 +54,7 @@ Her work spans semantic resume intelligence platforms (**IntelliHire**), citatio
 
 | Degree / Qualification | Institution | Period | Grade / Percentage |
 |---|---|---|---|
-| **B.Tech in Artificial Intelligence & Data Science** | BRACT's Vishwakarma Institute of Technology, Pune | 2025 – 2028 | **CGPA: 9.12** |
+| **B.Tech in Artificial Intelligence & Data Science** | BRACT's Vishwakarma Institute of Technology, Pune | 2025 – 2028 | **CGPA: 9.21** |
 | **Diploma in Computer Engineering** | Vidya Pratishthan Polytechnic, Indapur | 2022 – 2025 | **Percentage: 92.29%** |
 
 ---
