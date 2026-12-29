@@ -235,7 +235,6 @@ The repository includes `vercel.json` configured for single-page client routing:
 - **Email:** [anushkanpise@gmail.com](mailto:anushkanpise@gmail.com)
 - **GitHub:** [@anushka326](https://github.com/anushka326)
 - **LinkedIn:** [Anushka Pise](https://www.linkedin.com/in/anushka-p-978a8b327/)
-- **LeetCode:** [@anushka-326](https://leetcode.com/u/anushka-326/)
 - **Live Portfolio:** [self-portfolio-rho-ruby.vercel.app](https://self-portfolio-rho-ruby.vercel.app/)
 
 ---
