@@ -9,7 +9,7 @@ export default function About() {
       degree: "B.Tech in Artificial Intelligence & Data Science",
       institution: "BRACT's Vishwakarma Institute of Technology, Pune",
       period: "2025 – 2028",
-      score: "CGPA: 9.12",
+      score: "CGPA: 9.21",
       badgeColor: "bg-yellow"
     },
     {
